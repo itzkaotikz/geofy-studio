@@ -2,7 +2,7 @@
  "title": "Fast alle Kanadier wohnen an der Grenze",
  "series": "Wo leben alle",
  "nr": 4,
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-11-27",
  "outro": "neu",
  "priority": 3,
@@ -18,7 +18,7 @@
  "youtube_title": "Fast alle Kanadier wohnen an der Grenze",
  "highlight": "Wo leben alle",
  "cover": {
-  "time": 3.0,
+  "time": 9.0,
   "kicker": "WO LEBEN ALLE?",
   "lines": "Fast alle|Kanadier wohnen|an der Grenze."
  },
@@ -33,6 +33,7 @@
   "Nunavut ≈ 2,09 Mio. km² > Mexiko ≈ 1,96 Mio. km²; Einwohner ≈ 37.000 (Zensus 2021)",
   "Nunavut ≈ 42.215 Einw. (StatCan, Q2 2026)"
  ],
- "words": 158,
- "story_todo": "story.js nach Eingang der Stimme bauen"
+ "words": 164,
+ "story_todo": "story.js nach Eingang der Stimme bauen",
+ "duration": 67.22
 }
