@@ -2,7 +2,7 @@
  "title": "Das kleinste Land der Welt ist eine Plattform",
  "series": "Wow",
  "nr": 9,
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-11-27",
  "outro": "neu",
  "priority": 3,
@@ -18,7 +18,7 @@
  "youtube_title": "Das kleinste Land der Welt ist eine Plattform",
  "highlight": "Wow",
  "cover": {
-  "time": 3.0,
+  "time": 9.25,
   "kicker": "WOW",
   "lines": "Dieses Land|ist kleiner als|2 Tennisplätze."
  },
@@ -33,6 +33,7 @@
   "Michael Bates seit 2012; 1 Dauerbewohner (CBS)",
   "UK 12-Seemeilen-Zone seit 1987"
  ],
- "words": 152,
- "story_todo": "story.js nach Eingang der Stimme bauen"
+ "words": 167,
+ "story_todo": "story.js nach Eingang der Stimme bauen",
+ "duration": 67.69
 }
