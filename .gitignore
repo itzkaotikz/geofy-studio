@@ -10,3 +10,6 @@ _backup/
 .DS_Store
 __pycache__/
 .venv/
+
+# Website (Shop) ist ein eigenes, privates Projekt mit eigenem Git – nie ins öffentliche Repo
+website/
