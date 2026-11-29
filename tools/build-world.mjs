@@ -1,3 +1,4 @@
+// Danach immer: node tools/fix-borders.mjs data/world.json  (international anerkannte Grenzen, z. B. Krim → Ukraine)
 import fs from 'fs';
 import * as d3 from 'd3-geo';
 const src=JSON.parse(fs.readFileSync(process.argv[2]));

@@ -20,11 +20,12 @@ Online lädt die App immer die neueste Version. Erscheint unten „Neue Version 
 |---|---|
 | `index.html` | Oberfläche und Styles |
 | `js/app.js` | Studio-Logik: Kanäle, Quiz, Wissen, Export |
-| `data/world.json` | Ländergrenzen (Natural Earth 1:50m, gemeinfrei) inkl. leichter Version für Übersichtskarten |
+| `data/world.json` | Ländergrenzen (Natural Earth 1:50m, gemeinfrei) inkl. leichter Version für Übersichtskarten. International anerkannte Grenzen: Krim gehört zur Ukraine (`tools/fix-borders.mjs`) |
 | `vendor/` | d3 (ISC), mp4-muxer (MIT) |
 | `fonts/` | Bricolage Grotesque, Hanken Grotesk, JetBrains Mono (SIL OFL) |
 | `sw.js` | Offline-Modus und Update-Erkennung |
-| `tools/build-world.mjs` | Erzeugt `data/world.json` aus Natural Earth (`npm i d3-geo`) |
+| `tools/build-world.mjs` | Erzeugt `data/world.json` aus Natural Earth (`npm i d3-geo`). Danach immer `node tools/fix-borders.mjs data/world.json` |
+| `tools/fix-borders.mjs` | Ordnet De-facto-Gebiete dem international anerkannten Staat zu (derzeit: Krim → Ukraine), ohne Zusatzpakete |
 
 ## Neue Kanäle
 In `js/app.js` einen Eintrag in `CHANNELS` ergänzen (Name, Handle, Farben).
