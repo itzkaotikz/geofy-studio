@@ -2,7 +2,7 @@
  "title": "Warum liegt Lesotho komplett in Südafrika?",
  "series": "Warum ist",
  "nr": 10,
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-11-30",
  "outro": "neu",
  "look": "v3",
@@ -17,7 +17,7 @@
  "youtube_title": "Warum liegt Lesotho komplett in Südafrika?",
  "highlight": "Warum ist",
  "cover": {
-  "time": 3.0,
+  "time": 1.0,
   "kicker": "WARUM IST …?",
   "lines": "Ein Land|mitten in|Südafrika."
  },
@@ -31,5 +31,6 @@
   "tiefster Punkt 1.400 m, höchster Tiefpunkt aller Länder",
   "Wasserprojekt: ≈ 60 % des Wassers von Gauteng/Johannesburg (EWN, The Conversation)"
  ],
- "words": 172
+ "words": 172,
+ "duration": 72.97
 }
