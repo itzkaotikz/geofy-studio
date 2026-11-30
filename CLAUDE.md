@@ -90,6 +90,7 @@ Details: `pipeline/README.md` (job.json-Felder, Skript- und Tempo-Regeln). Vault
 - Der alte Silben-Abgleich `pipeline/align.py` ist nur noch Fallback: Er lag bei Afrika bis zu 6 s daneben (Test 2026-11-27).
   Whisper trifft das freigegebene Original auf ≈ 0,1 s.
 - Mix: Stimme voll, Effekte ≈ 30–50 %, Lautheit −14 LUFS (TikTok-Standard).
+- **Effekte leiser und seltener (Feedback 2026-11-30):** `pipeline/sfx.py` setzt Pops nur noch bei Kernaussagen: höchstens 2 pro Szene, mindestens 2,5 s Abstand, nicht direkt an einem Szenen-Whoosh; Pop-Lautstärke 0,30 statt 0,55, Whoosh 0,45 statt 0,6. Nicht wieder lauter machen.
 
 ### Cover
 - **Ohne Chips** rendern (kein Geisterlabel), Überschrift darf keine Karteninhalte verdecken, Frame passend wählen (`cover.time` in job.json).
