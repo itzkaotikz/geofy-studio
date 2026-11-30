@@ -2,7 +2,7 @@
  "title": "4 Kilometer und 21 Stunden Zeitunterschied",
  "series": "Grenz-Kuriositäten",
  "nr": 10,
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-11-30",
  "outro": "neu",
  "look": "v3",
@@ -17,7 +17,7 @@
  "youtube_title": "4 Kilometer und 21 Stunden Zeitunterschied",
  "highlight": "Grenz-Kuriositäten",
  "cover": {
-  "time": 3.0,
+  "time": 10.6,
   "kicker": "GRENZ-KURIOSITÄTEN",
   "lines": "4 km entfernt.|21 Stunden|Unterschied."
  },
@@ -30,5 +30,6 @@
   "Meer friert im Winter zu, Überqueren theoretisch möglich (Mental Floss)",
   "Lynne Cox 1987, Glückwunsch Reagan und Gorbatschow (Atlas Obscura)"
  ],
- "words": 175
+ "words": 175,
+ "duration": 67.77
 }

@@ -72,6 +72,7 @@ Details: `pipeline/README.md` (job.json-Felder, Skript- und Tempo-Regeln). Vault
 - Ständig Bewegung: alle 2–3 s ein neues Element, 15–22 Bildmomente pro Video, jede Szene 2–4 Kamerafahrten auf Schlüsselwörter.
 - **Zoomspanne pro Szene mindestens ca. 1,5°** (besser ≥ 6° Breite in `viewBox`), sonst wird das Satellitenbild unscharf.
 - **Polarregionen:** Engine-Kamera nur bis **84° N / −80° S**. Antarktis und Pole in **eigenen Panels mit flächentreuer Azimutalprojektion** zeichnen (`d3.geoAzimuthalEqualArea`), nicht über die Hauptkamera.
+- **Sehr kleine Inseln/Orte (< 50 km²)** nicht über die Engine-Kamera zoomen (zu klein, unscharf), sondern als vergrößertes Inset-Panel mit eigener `d3.geoMercator().fitExtent` zeichnen (Beispiel `jobs/grenz-10-diomedes/story.js`, Funktion `ipanel`).
 - Gleich große Länder vergleichen: `moved()` (True-Size-Rotation), bei FRA/ESP nur Festland.
 - Flächen in `geo.json`: Ringe gegen den Uhrzeigersinn, sonst füllt d3 die ganze Welt. Geodaten: Natural Earth 1:10m (gemeinfrei).
 - Chips bei y = 1180, große Zahlen mit `big(ctx,txt,a,480)`, pro Moment nur eine Einblendung.
