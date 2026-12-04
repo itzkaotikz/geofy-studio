@@ -1,0 +1,60 @@
+{
+ "title": "Städte, die versinken",
+ "series": "Geofy Doku",
+ "nr": 3,
+ "format": "16:9",
+ "platform": "YouTube",
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-04",
+ "words": 827,
+ "chapters": [
+  {
+   "title": "Kapitel 1 – Eine Hauptstadt zieht um",
+   "start": 0
+  },
+  {
+   "title": "Kapitel 2 – Nicht nur das Meer steigt",
+   "start": 3
+  },
+  {
+   "title": "Kapitel 3 – Jakarta",
+   "start": 6
+  },
+  {
+   "title": "Kapitel 4 – Mexiko-Stadt",
+   "start": 10
+  },
+  {
+   "title": "Kapitel 5 – Venedig",
+   "start": 14
+  },
+  {
+   "title": "Kapitel 6 – Ein weltweites Problem",
+   "start": 17
+  },
+  {
+   "title": "Kapitel 7 – Es geht auch anders",
+   "start": 19
+  },
+  {
+   "title": "Kapitel 8 – Was bleibt?",
+   "start": 22
+  }
+ ],
+ "youtube_title": "Städte, die versinken: Warum Jakarta umzieht | Jakarta, Mexiko-Stadt, Venedig, Tokio",
+ "check": [
+  "Nusantara: politische Hauptstadt ab 2028, Jakarta formal weiter Hauptstadt (The Star 27.11.2026)",
+  "Nusantara-Kern ≈ 10.000 Einwohner (NPR 4/2026)",
+  "Meeresspiegel 3,82 mm/Jahr 2015–2025 (Copernicus)",
+  "Jakarta Ø 3,5 cm/Jahr (BRIN, Jakarta Post 1/2026), Küste bis 7 cm (PreventionWeb)",
+  "Nord-Jakarta bis 4 m seit 1970er (JICA)",
+  "≈ 40 % unter dem Meeresspiegel (WUR)",
+  "Giant Sea Wall ≈ 500 km (China Daily 1/2026)",
+  "Mexiko-Stadt ≈ 25 cm/Jahr (NASA NISAR, AP 5/2026); Flughafen schnell sinkend (Futura)",
+  "Venedig 1–2 mm/Jahr, Pumpverbot 1970er (EBSCO); 23 cm 1897–1983, 12 cm Senkung (Academia); MOSE 78 Tore, seit 2020",
+  "Bangkok > 1 cm (WEF), Manila 10–12 cm, Mekong ≈ 7 cm (WUR)",
+  "≈ 71 % der Küstenbevölkerung in absinkenden Gebieten (PreventionWeb)",
+  "Tokio bis ≈ 4,5 m, Gesetze 1961/1963, heute ≈ 1 cm/Jahr oder weniger (Umweltministerium Japan, IGES); JICA-Projekt Jakarta 2018–2022"
+ ]
+}
