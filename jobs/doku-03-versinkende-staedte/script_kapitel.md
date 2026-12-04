@@ -1,5 +1,5 @@
 ## Kapitel 1 – Eine Hauptstadt zieht um
-Indonesien baut gerade eine komplett neue Hauptstadt. Mitten im Regenwald von Borneo, mehr als tausend Kilometer von der alten entfernt. Sie heißt Nusantara, und ab 2028 soll dort die Politik des Landes sitzen. Bisher leben dort allerdings erst wenige Tausend Menschen, und der Umzug kommt nur langsam voran.
+Indonesien baut gerade eine komplett neue Hauptstadt. Mitten im Regenwald von Borneo, mehr als tausend Kilometer von der alten entfernt. Sie heißt Nusantara, und ab 2028 soll dort die Politik des Landes sitzen. Bisher leben im Kern der Stadt allerdings erst rund zehntausend Menschen, und der Umzug kommt nur langsam voran.
 
 Der Grund für diesen Umzug liegt in Jakarta. Die alte Hauptstadt mit über zehn Millionen Menschen hat ein Problem, das man kaum glauben kann: Sie versinkt.
 
