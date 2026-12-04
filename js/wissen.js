@@ -252,7 +252,7 @@ const tagify=s=>'#'+s.toLowerCase().replace(/[^a-z0-9äöüß]/g,'');
 function renderCaption(){const s=seriesObj(); const first=(W.state.script.trim().split(/(?<=[.?!])\s/)[0]||'').trim();
  const counts=new Map(); W.scenes.forEach(sc=>sc.an.ents.forEach(e=>{const k=e.kind==='country'?nameOfId(e.id):e.kind==='city'?e.name:e.kind==='sea'?e.name:e.text; counts.set(k,(counts.get(k)||0)+1);}));
  const top=[...counts.entries()].sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
- const tags=[top[0]?tagify(top[0]):'#weltkarte', s.tag, '#geografie', top[1]?tagify(top[1]):'#geowissen', '#lernenmittiktok'];
+ const tags=[top[0]?tagify(top[0]):'#weltkarte', s.tag, '#geografie', top[1]?tagify(top[1]):'#geowissen', '#lernenmitspaß'];
  const uniq=[...new Set(tags)]; while(uniq.length<5) uniq.splice(3,0,['#geowissen','#allgemeinwissen','#weltkarte'].find(x=>!uniq.includes(x)));
  const hook=first.length>140?first.slice(0,137)+'…':first;
  $('wCaption').value=`${hook} 🌍 Wusstest du das schon?\n\n${uniq.slice(0,5).join(' ')}`;}

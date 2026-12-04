@@ -5,7 +5,8 @@ import json, os, sys
 slug = sys.argv[1]
 root = os.path.join(os.path.dirname(__file__), '..')
 job = json.load(open(os.path.join(root, 'jobs', slug, 'job.json')))
-tags = ' '.join(job.get('hashtags', []))
+# Seit 2026-12-04: letzter Hashtag #lernenmitspaß statt #lernenmittiktok (gilt auch für alte Jobs)
+tags = ' '.join('#lernenmitspaß' if h.lower() == '#lernenmittiktok' else h for h in job.get('hashtags', []))
 cap = job.get('caption', '').strip()
 title = job.get('youtube_title') or job.get('title', slug)
 story = job.get('story') or {}

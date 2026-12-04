@@ -48,7 +48,7 @@ const T={
   q:i=>`LAND ${i} / 5`,ask:'Welches Land ist markiert?',later:'Auflösung auf der letzten Slide',levels:['Leicht','Leicht','Mittel','Schwer','Profi'],
   sol:'Auflösung',how:'Wie viele hattest du?',comment:'Schreib deine Lösung in die Kommentare',cta:'Gib dem Video ein Like, schreib deine Lösung in die Kommentare und schick es jemandem, der sein Wissen testen soll.',follow:h=>`Folge ${h} für das nächste Quiz`,go:'LOS',
   caption:c=>{const H=['Wie viele der 5 Länder erkennst du?','Schaffst du 5/5? Die letzten beiden haben es in sich.','Nur echte Geo-Profis erkennen alle 5.'];
-   const tags=['#geoquiz',c.tags[1]||c.tags[0]||'#länderquiz','#geografie','#länderquiz','#lernenmittiktok']; // 5, most relevant first
+   const tags=['#geoquiz',c.tags[1]||c.tags[0]||'#länderquiz','#geografie','#länderquiz','#lernenmitspaß']; // 5, most relevant first
    return `#${c.ep} · ${c.region}${c.level?' · '+c.level:''} 🌍
 ${H[(c.n-1)%H.length]}
 Zähl mit: 3/5, 4/5 oder 5/5? Gib dem Video ein Like, schreib deine Lösung in die Kommentare und schick es jemandem, der sein Wissen testen soll.

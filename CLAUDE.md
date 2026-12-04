@@ -65,7 +65,7 @@ Details: `pipeline/README.md` (job.json-Felder, Skript- und Tempo-Regeln). Vault
 - **Outro wörtlich (neu, seit „Sahara“):** „Wusstest du das schon? Gib dem Video ein Like, folg uns für mehr, und schick es jemandem, den das auch interessiert.“
   Dazu die Outro-Karte **Like · Folgen · Teilen** (Symbole blenden auf das jeweilige Wort ein).
 - Zahlen gerundet („rund“, „etwa“), Unsicheres in `check` und in der Skript-Notiz unter „Zu prüfen“. Politisch neutral, international anerkannte Grenzen.
-- Caption: 1–2 Sätze Hook, endet mit „Wusstest du das schon?“, **genau 5 Hashtags**: Thema, Serie, `#geografie`, Nische, `#lernenmittiktok`.
+- Caption: 1–2 Sätze Hook, endet mit „Wusstest du das schon?“, **genau 5 Hashtags**: Thema, Serie, `#geografie`, Nische, `#lernenmitspaß` (seit 2026-12-04 statt `#lernenmittiktok`, auch bei Captions alter Videos ersetzen).
 
 ### Bild
 - **Look v3 „Satellit Nachtblau“ ist Standard** für neue Videos: in `job.json` `"look": "v3"`, in story.js `big()` auf `KV.bigText` umleiten, Animationen aus `js/fx.js` (Vorlage `pipeline/story_template_v3.js`, Details in `pipeline/README.md`). Quiz bleibt Stil A · Studio.

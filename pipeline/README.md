@@ -18,7 +18,7 @@ Vorschau ohne Stimme: `python3 -m http.server 8766 &` und dann `node pipeline/re
  "series": "Was wäre wenn", "nr": 5, "status": "wartet-auf-stimme",
  "created": "2026-11-05", "priority": 1, "outro": "neu",
  "caption": "Hook-Satz mit Emoji. Wusstest du das schon?",
- "hashtags": ["#thema", "#serie", "#geografie", "#nische", "#lernenmittiktok"],
+ "hashtags": ["#thema", "#serie", "#geografie", "#nische", "#lernenmitspaß"],
  "youtube_title": "…", "highlight": "Was wäre wenn",
  "story": {"question": "Umfragefrage für die Instagram-Story", "options": ["Ja", "Nein"]},
  "cover": {"time": 3.5, "kicker": "WAS WÄRE WENN", "lines": "Zeile 1|Zeile 2|Zeile 3 (pink)"},
@@ -40,7 +40,7 @@ Status: `idee` → `skript` → `wartet-auf-stimme` → `in-produktion` → `fer
 - Outro wörtlich: „Wusstest du das schon? Gib dem Video ein Like, folg uns für mehr, und schick es jemandem, den das auch interessiert.“
 - Politisch neutral, keine Wertung. Bei Konflikten werden nur Fakten erzählt. International anerkannte Grenzen gelten (z. B. die Krim als Teil der Ukraine einfärben).
 - Zahlen gerundet („rund“, „etwa“). Alles Unsichere kommt in `check`.
-- Caption: 1–2 Sätze mit Hook, endet mit „Wusstest du das schon?“. Genau 5 Hashtags: Thema, Serie, #geografie, Nische, #lernenmittiktok.
+- Caption: 1–2 Sätze mit Hook, endet mit „Wusstest du das schon?“. Genau 5 Hashtags: Thema, Serie, #geografie, Nische, #lernenmitspaß (seit 2026-12-04, ersetzt #lernenmittiktok).
 - Themenwahl: `jobs/themen.json` (Warteschlange, Quoten Deutschland/Türkei, nächste Folgennummern).
 
 ## Tempo und Bildsprache (seit 2026-11-19, Priorität)
