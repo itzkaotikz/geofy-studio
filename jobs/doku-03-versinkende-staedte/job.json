@@ -5,7 +5,7 @@
  "format": "16:9",
  "platform": "YouTube",
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-04",
  "words": 827,
  "chapters": [
@@ -56,5 +56,12 @@
   "Bangkok > 1 cm (WEF), Manila 10–12 cm, Mekong ≈ 7 cm (WUR)",
   "≈ 71 % der Küstenbevölkerung in absinkenden Gebieten (PreventionWeb)",
   "Tokio bis ≈ 4,5 m, Gesetze 1961/1963, heute ≈ 1 cm/Jahr oder weniger (Umweltministerium Japan, IGES); JICA-Projekt Jakarta 2018–2022"
- ]
+ ],
+ "cover": {
+  "time": 33.0,
+  "kicker": "GEOFY DOKU #3",
+  "lines": "Städte,|die|versinken."
+ },
+ "outro": "doku (Kommentar-Frage + Abonnieren)",
+ "duration": 320.66
 }
