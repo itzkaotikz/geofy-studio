@@ -5,7 +5,7 @@
  "format": "16:9",
  "platform": "YouTube",
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-04",
  "words": 1056,
  "chapters": [
@@ -60,5 +60,12 @@
   "Tschukotka Anfang 1990er > 160.000, 2021 ≈ 47.500 – zu prüfen",
   "Kanada: 66 % innerhalb 100 km der Grenze zu den USA (Statistics Canada 2021)",
   "Russland erwärmt sich ≈ 2,5× so schnell (Moscow Times)"
- ]
+ ],
+ "cover": {
+  "time": 70.0,
+  "kicker": "GEOFY DOKU #4",
+  "lines": "Warum ist|Russland|so leer?"
+ },
+ "outro": "doku (Kommentar-Frage + Abonnieren)",
+ "duration": 423.53
 }
