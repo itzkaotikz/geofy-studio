@@ -33,17 +33,17 @@ const url = `http://localhost:${PORT}/pipeline/page.html?job=${encodeURIComponen
       if (KV.FORMAT === '16:9') { // YouTube-Thumbnail: Text links, Karte rechts
         const g2 = ctx.createLinearGradient(0, 0, 1250, 0); g2.addColorStop(0, 'rgba(11,28,42,0.97)'); g2.addColorStop(0.6, 'rgba(11,28,42,0.85)'); g2.addColorStop(1, 'rgba(11,28,42,0)'); ctx.fillStyle = g2; ctx.fillRect(0, 0, 1250, 1080);
         ctx.textAlign = 'left'; ctx.font = `700 40px ${FM}`; ctx.fillStyle = C.ok; ctx.fillText(kicker, L, 300);
-        const ls = lines.split('|'); ls.forEach((l, i) => { ctx.font = `800 190px ${FD}`; ctx.fillStyle = i === ls.length - 1 ? C.target : C.ink; ctx.fillText(l, L - 6, 480 + i * 190, 1100); });
+        const ls = lines.split('|'); let z = 190; ctx.font = `800 ${z}px ${FD}`; while (z > 150 && Math.max(...ls.map(l => ctx.measureText(l).width)) > 1100) { z -= 4; ctx.font = `800 ${z}px ${FD}`; } window.COVER_WARN = Math.max(...ls.map(l => ctx.measureText(l).width)) > 1100 ? 'zu lang' : (z < 190 ? 'verkleinert auf ' + z + ' px' : ''); ls.forEach((l, i) => { ctx.fillStyle = i === ls.length - 1 ? C.target : C.ink; ctx.fillText(l, L - 6, 480 + i * 190, 1100); });
         ctx.font = `800 56px ${FD}`; ctx.fillStyle = C.ink; ctx.fillText('geofy', L, 1000); const bw2 = ctx.measureText('geofy').width; ctx.fillStyle = C.target; ctx.fillText('.', L + bw2 + 2, 1000);
         return c.toDataURL('image/png'); }
       const g = ctx.createLinearGradient(0, 0, 0, 860);
       g.addColorStop(0, 'rgba(11,28,42,1)'); g.addColorStop(0.55, 'rgba(11,28,42,0.95)'); g.addColorStop(1, 'rgba(11,28,42,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 860);
       ctx.textAlign = 'left'; ctx.font = `700 30px ${FM}`; ctx.fillStyle = C.ok; ctx.fillText(kicker, L, 400);
-      const ls = lines.split('|'); ls.forEach((l, i) => { ctx.font = `800 120px ${FD}`; ctx.fillStyle = i === ls.length - 1 ? C.target : C.ink; ctx.fillText(l, L, 525 + i * 126, 860); });
+      const ls = lines.split('|'); let z = 120; ctx.font = `800 ${z}px ${FD}`; while (z > 96 && Math.max(...ls.map(l => ctx.measureText(l).width)) > 860) { z -= 2; ctx.font = `800 ${z}px ${FD}`; } window.COVER_WARN = Math.max(...ls.map(l => ctx.measureText(l).width)) > 860 ? 'zu lang' : (z < 120 ? 'verkleinert auf ' + z + ' px' : ''); ls.forEach((l, i) => { ctx.fillStyle = i === ls.length - 1 ? C.target : C.ink; ctx.fillText(l, L, 525 + i * 126, 860); });
       ctx.font = `800 44px ${FD}`; ctx.fillStyle = C.ink; ctx.fillText('geofy', L, 1500); const bw = ctx.measureText('geofy').width; ctx.fillStyle = C.target; ctx.fillText('.', L + bw + 2, 1500);
       return c.toDataURL('image/png');
     }, [cv.time ?? 4, cv.kicker || 'GEOFY', cv.lines || job.title || slug]);
-    fs.writeFileSync(path.join(OUT, 'cover.png'), Buffer.from(d.split(',')[1], 'base64')); console.log('cover ok');
+    fs.writeFileSync(path.join(OUT, 'cover.png'), Buffer.from(d.split(',')[1], 'base64')); const cw = await p.evaluate(() => window.COVER_WARN || ''); if (cw === 'zu lang') console.warn('WARNUNG Cover: eine Zeile ist zu lang und wird gestaucht. Bitte kürzen (Faustregel 9:16: höchstens ca. 15 Zeichen pro Zeile).'); else if (cw) console.warn('Hinweis Cover: Überschrift ' + cw + ', damit nichts gestaucht wird.'); console.log('cover ok');
   } else {
     const fps = +arg || 30; const n = Math.ceil(info.total * fps);
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(fps), '-movflags', '+faststart', path.join(OUT, 'silent.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });

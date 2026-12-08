@@ -95,6 +95,7 @@ Details: `pipeline/README.md` (job.json-Felder, Skript- und Tempo-Regeln). Vault
 - **Effekte leiser und seltener (Feedback 2026-11-30):** `pipeline/sfx.py` setzt Pops nur noch bei Kernaussagen: höchstens 2 pro Szene, mindestens 2,5 s Abstand, nicht direkt an einem Szenen-Whoosh; Pop-Lautstärke 0,30 statt 0,55, Whoosh 0,45 statt 0,6. Nicht wieder lauter machen.
 
 ### Cover
+- **Überschrift nicht stauchen (Feedback 2026-12-08):** Zeilen kurz halten, im 9:16-Cover höchstens ca. **15 Zeichen pro Zeile** (lieber 4 kurze Zeilen als 3 lange, z. B. „1985 gab es|sie noch. Heute|verschwunden.“ statt „1985 gab es sie noch.“). Catchy bleibt Priorität. `render.js cover` verkleinert die Schrift bei Bedarf und warnt, wenn eine Zeile trotzdem gestaucht würde: dann kürzen.
 - **Ohne Chips** rendern (kein Geisterlabel), Überschrift darf keine Karteninhalte verdecken, Frame passend wählen (`cover.time` in job.json).
 
 ### Ablage
