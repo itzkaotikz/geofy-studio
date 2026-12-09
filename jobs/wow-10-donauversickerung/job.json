@@ -1,0 +1,31 @@
+{
+ "title": "Hier verschwindet die Donau",
+ "series": "Wow",
+ "nr": 10,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-09",
+ "words": 172,
+ "cover": {
+  "kicker": "WOW",
+  "lines": "Hier|verschwindet|die Donau."
+ },
+ "hashtags": [
+  "#donau",
+  "#wow",
+  "#geografie",
+  "#deutschland",
+  "#lernenmitspaß"
+ ],
+ "caption": "Hier verschwindet die Donau im Boden 🌊 und taucht in einem ganz anderen Fluss wieder auf. Wusstest du das schon?",
+ "check": [
+  "Hauptversickerung Immendingen/Möhringen (Brühl), weitere bei Fridingen (LGRB, Wikipedia)",
+  "Vollversickerung 1921 an 309 Tagen (schule-bw.de, Arbeitskreis Landeskunde RP Freiburg)",
+  "Markierungsversuch Adolf Knop 9.10.1877 mit Fluoreszein, Salz, Schieferöl; Salzmenge schwankt in Quellen (1 t / 20 t) → im Skript ohne Zahl",
+  "Aachtopf ≈ 12 km südlich von Immendingen (Geopark Schwäbische Alb)",
+  "Aachtopf: stärkste Karstquelle Deutschlands, mittlere Schüttung ≈ 8.000 l/s (LGRB)",
+  "Aach → Bodensee (Radolfzell) → Rhein → Nordsee (Donaubergland-Flyer)",
+  "1927 Staatsgerichtshof: Württemberg und Preußen gegen Baden (ZaöRV 1929)",
+  "„Tage später“ (Laufzeit Farbstoff) zu prüfen, genaue Stundenzahl nicht belegt"
+ ]
+}
