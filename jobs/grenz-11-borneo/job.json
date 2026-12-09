@@ -4,7 +4,9 @@
  "nr": 11,
  "cover": {
   "kicker": "GRENZ-KURIOSITÄTEN",
-  "lines": "Eine Insel,|drei Länder."
+  "lines": "Eine Insel,|drei Länder.",
+  "time": 12.0,
+  "shift": 2.5
  },
  "hashtags": [
   "#borneo",
@@ -23,7 +25,8 @@
   "Temburong-Brücke: eröffnet 2020, Länge ≈ 30 km (davon ≈ 14 km über See) – zu prüfen"
  ],
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-09",
- "words": 167
+ "words": 167,
+ "duration": 65.13
 }
