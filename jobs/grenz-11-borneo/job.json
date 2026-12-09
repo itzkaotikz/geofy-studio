@@ -1,0 +1,29 @@
+{
+ "title": "Diese Insel gehört drei Ländern",
+ "series": "Grenz-Kuriositäten",
+ "nr": 11,
+ "cover": {
+  "kicker": "GRENZ-KURIOSITÄTEN",
+  "lines": "Eine Insel,|drei Länder."
+ },
+ "hashtags": [
+  "#borneo",
+  "#grenzkuriositäten",
+  "#geografie",
+  "#indonesien",
+  "#lernenmitspaß"
+ ],
+ "caption": "Diese Insel ist doppelt so groß wie Deutschland und gehört drei Ländern 🏝️ Eins davon ist sogar zerschnitten. Wusstest du das schon?",
+ "check": [
+  "Borneo 748.168 km², drittgrößte Insel (Wikipedia); Deutschland 357.600 km² → ≈ 2,1×",
+  "einzige Insel mit drei Staaten (geology.com, WorldAtlas)",
+  "Indonesien ≈ 73 %, Malaysia ≈ 26 %, Brunei ≈ 1 % (Wikipedia)",
+  "Name Borneo soll von Brunei kommen (mehrere Quellen, „soll“)",
+  "Brunei verlor im 19. Jh. Gebiete an die weißen Radschas, daraus Teilung in zwei Teile (Wikipedia History of Brunei); Limbang (Sarawak) trennt die Hälften",
+  "Temburong-Brücke: eröffnet 2020, Länge ≈ 30 km (davon ≈ 14 km über See) – zu prüfen"
+ ],
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-09",
+ "words": 167
+}
