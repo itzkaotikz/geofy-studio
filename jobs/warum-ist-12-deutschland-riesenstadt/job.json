@@ -1,0 +1,29 @@
+{
+ "title": "Warum hat Deutschland keine Riesenstadt?",
+ "series": "Warum ist",
+ "nr": 12,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-09",
+ "words": 179,
+ "cover": {
+  "kicker": "WARUM IST …?",
+  "lines": "Deutschland|hat keine|Riesenstadt?"
+ },
+ "hashtags": [
+  "#deutschland",
+  "#warumist",
+  "#geografie",
+  "#berlin",
+  "#lernenmitspaß"
+ ],
+ "caption": "Paris über 12 Millionen, London rund 9 – und Berlin? 🇩🇪 Warum Deutschland keine Riesenstadt hat. Wusstest du das schon?",
+ "check": [
+  "Île-de-France 12,59 Mio. (Insee, 1.1.2026), ≈ 18 % der Franzosen (CCI Paris IdF)",
+  "Berlin 3,70 Mio. Ende 2025 (Amt für Statistik BB, Bevölkerungsfortschreibung); Melderegister 3,91 Mio.",
+  "Berlin-Anteil: 3,7 / 83,5 Mio. ≈ 4,4 % → „nicht mal jeder Zwanzigste“",
+  "London ≈ 9 Mio. (Greater London, ONS) – Zahl nicht frisch geprüft",
+  "Heiliges Römisches Reich im 18. Jh.: 294–348 Staaten (Wikipedia Kleinstaaterei)",
+  "Hamburg größter Seehafen Deutschlands; Bonn Regierungssitz 1949–1990/99"
+ ]
+}
