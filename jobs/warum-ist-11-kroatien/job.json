@@ -3,12 +3,13 @@
  "series": "Warum ist",
  "nr": 11,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-09",
  "words": 175,
  "cover": {
   "kicker": "WARUM IST …?",
-  "lines": "Warum ist|Kroatien ein|Bumerang?"
+  "lines": "Warum ist|Kroatien ein|Bumerang?",
+  "time": 37.0
  },
  "hashtags": [
   "#kroatien",
@@ -25,5 +26,6 @@
   "Bumerang-Form als Folge der Habsburg-Osmanen-Grenze (Militärgrenze) und venezianischen Dalmatiens: vereinfacht, zu prüfen",
   "Kroatien EU-Beitritt 1.7.2013; Bosnien-Herzegowina nicht in der EU",
   "Pelješac-Brücke 2,4 km, eröffnet 26.7.2022 (EU-Kommission)"
- ]
+ ],
+ "duration": 70.25
 }
