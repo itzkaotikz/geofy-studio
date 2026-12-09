@@ -22,6 +22,7 @@ Vorschau ohne Stimme: `python3 -m http.server 8766 &` und dann `node pipeline/re
  "youtube_title": "…", "highlight": "Was wäre wenn",
  "story": {"question": "Umfragefrage für die Instagram-Story", "options": ["Ja", "Nein"]},
  "cover": {"time": 3.5, "kicker": "WAS WÄRE WENN", "lines": "Zeile 1|Zeile 2|Zeile 3 (pink)"},
+ ("cover.shift": optional, Grad Breite; verschiebt die Karte nur im Cover nach unten, damit die Überschrift nichts verdeckt)
  "popwords": ["Wörter mit Pop-Sound"],
  "spoken": {"Montreux": "mongtrö"},
  "check": ["Fakten, die vor dem Posten zu prüfen sind"],

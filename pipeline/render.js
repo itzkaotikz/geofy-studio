@@ -25,10 +25,10 @@ const url = `http://localhost:${PORT}/pipeline/page.html?job=${encodeURIComponen
     for (const t of times) { const d = await p.evaluate(t => frame(+t, 0.85), t); fs.writeFileSync(path.join(OUT, `preview_t${t}.jpg`), Buffer.from(d.split(',')[1], 'base64')); }
     console.log('preview', times.join(','));
   } else if (cmd === 'cover') {
-    const job = await p.evaluate(() => window.JOB); const cv = job.cover || {};
+    const job = await p.evaluate(() => window.JOB); const cv = job.cover || {}; if (cv.shift) await p.evaluate(v => { window.COVER_SHIFT = v; }, cv.shift);
     const d = await p.evaluate(([t, kicker, lines]) => {
       const c = document.getElementById('c'), ctx = c.getContext('2d');
-      S.scenes.forEach(s => { s.noSubs = true; s.head = ''; }); window.NO_COUNTER = 1; window.NO_CHIPS = 1; KV.draw(ctx, +t);
+      S.scenes.forEach(s => { s.noSubs = true; s.head = ''; if (window.COVER_SHIFT) (s.cams || []).forEach(c => { if (c.view && !c.view._sh) c.view = Object.assign({}, c.view, { lat: c.view.lat + window.COVER_SHIFT, _sh: 1 }); }); }); window.NO_COUNTER = 1; window.NO_CHIPS = 1; KV.draw(ctx, +t);
       const { C, FD, FM, L } = KV;
       if (KV.FORMAT === '16:9') { // YouTube-Thumbnail: Text links, Karte rechts
         const g2 = ctx.createLinearGradient(0, 0, 1250, 0); g2.addColorStop(0, 'rgba(11,28,42,0.97)'); g2.addColorStop(0.6, 'rgba(11,28,42,0.85)'); g2.addColorStop(1, 'rgba(11,28,42,0)'); ctx.fillStyle = g2; ctx.fillRect(0, 0, 1250, 1080);

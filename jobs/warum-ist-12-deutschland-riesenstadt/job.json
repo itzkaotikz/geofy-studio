@@ -3,12 +3,14 @@
  "series": "Warum ist",
  "nr": 12,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-09",
  "words": 179,
  "cover": {
   "kicker": "WARUM IST …?",
-  "lines": "Deutschland|hat keine|Riesenstadt?"
+  "lines": "Deutschland|hat keine|Riesenstadt?",
+  "time": 31.0,
+  "shift": 3.8
  },
  "hashtags": [
   "#deutschland",
@@ -25,5 +27,6 @@
   "London ≈ 9 Mio. (Greater London, ONS) – Zahl nicht frisch geprüft",
   "Heiliges Römisches Reich im 18. Jh.: 294–348 Staaten (Wikipedia Kleinstaaterei)",
   "Hamburg größter Seehafen Deutschlands; Bonn Regierungssitz 1949–1990/99"
- ]
+ ],
+ "duration": 74.67
 }
