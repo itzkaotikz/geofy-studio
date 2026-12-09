@@ -4,7 +4,9 @@
  "nr": 13,
  "cover": {
   "kicker": "WARUM IST …?",
-  "lines": "Warum gehört|die Osterinsel|zu Chile?"
+  "lines": "Warum gehört|die Osterinsel|zu Chile?",
+  "time": 38.5,
+  "shift": 3.0
  },
  "hashtags": [
   "#osterinsel",
@@ -24,7 +26,8 @@
   "„Chile wollte im Pazifik Fuß fassen“: Motiv vereinfacht, zu prüfen"
  ],
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-09",
- "words": 172
+ "words": 172,
+ "duration": 72.03
 }
