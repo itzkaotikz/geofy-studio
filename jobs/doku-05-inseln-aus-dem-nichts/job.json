@@ -1,0 +1,72 @@
+{
+ "title": "Inseln aus dem Nichts",
+ "series": "Geofy Doku",
+ "nr": 5,
+ "format": "16:9",
+ "platform": "YouTube",
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-12",
+ "words": 922,
+ "chapters": [
+  {
+   "title": "Kapitel 1 – Land aus dem Nichts",
+   "start": 0
+  },
+  {
+   "title": "Kapitel 2 – Ein Land holt sich das Meer zurück",
+   "start": 3
+  },
+  {
+   "title": "Kapitel 3 – Palmen aus Sand",
+   "start": 8
+  },
+  {
+   "title": "Kapitel 4 – Das Land, das wächst",
+   "start": 12
+  },
+  {
+   "title": "Kapitel 5 – Der Haken: Sand wird knapp",
+   "start": 16
+  },
+  {
+   "title": "Kapitel 6 – Inseln als Machtfrage",
+   "start": 19
+  },
+  {
+   "title": "Kapitel 7 – Inseln gegen das Meer",
+   "start": 22
+  },
+  {
+   "title": "Kapitel 8 – Was bleibt?",
+   "start": 25
+  }
+ ],
+ "youtube_title": "Inseln aus dem Nichts: Warum Länder Land aus dem Meer holen | Niederlande, Dubai, Singapur, Malediven",
+ "cover": {
+  "kicker": "GEOFY DOKU #5",
+  "lines": "Inseln|aus dem|Nichts."
+ },
+ "check": [
+  "Flevopolder ≈ 970 km², größte künstliche Insel (Guinness, Wikipedia); Flevoland > 444.000 Einw. (2023)",
+  "Zuiderzee ≈ 5.000 km²; Abschlussdeich 32 km, 1932",
+  "Ostflevoland 1957, Südflevoland 1968; Provinz 1986",
+  "Almere ≈ 203.000 Einw. (Wikipedia Flevopolder) → „über 200.000“",
+  "„vor 100 Jahren noch Meer“ (visitflevoland.nl); „vor 70 Jahren Fische“ = 1950er",
+  "Berlin 891 km² < Flevopolder 970 km² ✓",
+  "Palm Jumeirah ab 2001, ≈ 94 Mio. m³ Sand, ≈ 7 Mio. t Fels, kein Stahl/Beton; Küste +72 km (Royal IHC)",
+  "Palm Jebel Ali / Deira nach Finanzkrise gestoppt (Wikipedia Palm Islands)",
+  "The World ≈ 300 Inseln, viele fast leer – zu prüfen",
+  "Monaco Mareterra 2024 ≈ 6 ha – zu prüfen",
+  "Singapur ≈ 6 Mio. Einwohner; 581,5 → 736 km² seit 1965 (seasia.co, SLA), ≈ 25 %",
+  "Jurong Island aus mehreren Inseln zusammengefügt – zu prüfen (sieben Inseln)",
+  "Hongkong-Flughafen Chek Lap Kok und Kansai auf künstlichen Inseln; Kansai sinkt – zu prüfen",
+  "UNEP 2022: ≈ 50 Mrd. t Sand und Kies pro Jahr, zweitmeistgenutzte Ressource nach Wasser",
+  "Wüstensand ungeeignet (Wind rundet Körner) (UBC, Wikipedia)",
+  "Exportstopps: Indonesien 2007 (laut sg101), Malaysia 2018/2019, Kambodscha 2017; Indonesien: 26 Inseln in Riau verschwunden (seasia.co)",
+  "Singapur nutzt seit 2016 Polder (Wikipedia Land reclamation in Singapore)",
+  "Spratlys: China ab Ende 2013 auf 7 Riffen, bis Dez. 2016 ≈ 1.300 ha = 13 km² (Wikipedia Great Wall of Sand); andere Anrainer deutlich weniger (USCC)",
+  "Schiedsspruch 12.7.2016 (PCA) überwiegend zugunsten der Philippinen; China erkennt ihn nicht an",
+  "Malediven: > 80 % der Inseln < 1 m über dem Meer; Hulhumalé seit 1997, ≈ 2 m, > 50.000 Einw. (NASA Earth Observatory)"
+ ]
+}
