@@ -3,12 +3,13 @@
  "series": "Krieg auf der Karte",
  "nr": 4,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-16",
  "words": 158,
  "cover": {
   "kicker": "KRIEG AUF DER KARTE",
-  "lines": "Eine Stadt|als Insel."
+  "lines": "Eine Stadt|als Insel.",
+  "time": 3.2
  },
  "hashtags": [
   "#westberlin",
@@ -29,5 +30,7 @@
   "Blockade-Ende 12. Mai 1949 (KAS)",
   "Mauer 13.8.1961–9.11.1989, 155 km rund um West-Berlin (berlin.de, Stiftung Berliner Mauer)",
   "Formulierung „anderer Staat“: DDR erst ab Okt. 1949; 1948 sowjetische Besatzungszone – Hook bezieht sich auf die ganze Zeit, ggf. prüfen"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant (atempo 1.02)",
+ "duration": 73.6
 }
