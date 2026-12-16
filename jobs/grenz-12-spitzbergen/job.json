@@ -1,0 +1,33 @@
+{
+ "title": "Spitzbergen: leben ohne Visum",
+ "series": "Grenz-Kuriositäten",
+ "nr": 12,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-16",
+ "words": 146,
+ "cover": {
+  "kicker": "GRENZ-KURIOSITÄTEN",
+  "lines": "Hier darf|jeder leben."
+ },
+ "hashtags": [
+  "#spitzbergen",
+  "#grenzkuriositäten",
+  "#geografie",
+  "#norwegen",
+  "#lernenmitspaß"
+ ],
+ "caption": "Auf diesen Inseln darfst du ohne Visum leben und arbeiten, egal woher du kommst 🧊 Aber es gibt einen Haken. Wusstest du das schon?",
+ "check": [
+  "Visumfreie Zone: jeder darf unbegrenzt leben und arbeiten, unabhängig von der Staatsangehörigkeit (Wikipedia „Politics of Svalbard“, Svalbard-Vertrag)",
+  "Einreise meist über Festland-Norwegen (Schengen) – dafür kann ein Visum nötig sein (AOL/Travel) → im Skript nicht erwähnt",
+  "Einwohner ≈ 2.900 (Svalbard Museum), gerundet 3.000",
+  "Vor 1920 Niemandsland (terra nullius), Kohlefunde um 1900, Longyearbyen 1906 gegründet (Wikipedia, Planet Wissen)",
+  "Vertrag 9.2.1920 in Paris, in Kraft 1925; Norwegen erhält Souveränität, Vertragsstaaten gleiche Rechte für wirtschaftliche Tätigkeit (Wikipedia Svalbard Treaty)",
+  "Barentsburg: russische Bergbausiedlung (Wikipedia Spitsbergen)",
+  "Longyearbyen: Menschen aus > 60 Nationen (Reiseblog) – „über 50“ vorsichtig, zu prüfen",
+  "Selbstversorgung nötig; Gouverneur kann Personen ohne Arbeit/Wohnung ausweisen (Al Jazeera, The Nation)",
+  "Eisbären: > 3.000 auf der Inselgruppe (Planet Wissen); Zählungen beziehen sich teils auf die ganze Barentssee-Population – zu prüfen",
+  "Mythos „Sterben verboten“ bewusst weggelassen (kein Gesetz, Bestattungen selten, letzte 2014)"
+ ]
+}
