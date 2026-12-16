@@ -3,12 +3,14 @@
  "series": "Krieg auf der Karte",
  "nr": 5,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-16",
  "words": 149,
  "cover": {
   "kicker": "KRIEG AUF DER KARTE",
-  "lines": "Ein Krieg in|38 Minuten."
+  "lines": "Ein Krieg in|38 Minuten.",
+  "time": 12.5,
+  "shift": 0.5
  },
  "hashtags": [
   "#sansibar",
@@ -28,5 +30,7 @@
   "≈ 500 Tote und Verletzte auf Sansibars Seite (inkl. Zivilisten), 1 britischer Seemann verletzt (Wikipedia)",
   "Sansibar heute Teil Tansanias (seit 1964)",
   "Ton: sachlich, keine Witze über Opfer"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 64.4
 }
