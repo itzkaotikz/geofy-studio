@@ -3,12 +3,14 @@
  "series": "Grenz-Kuriositäten",
  "nr": 12,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-16",
  "words": 146,
  "cover": {
   "kicker": "GRENZ-KURIOSITÄTEN",
-  "lines": "Hier darf|jeder leben."
+  "lines": "Hier darf|jeder leben.",
+  "time": 16.0,
+  "shift": 1.2
  },
  "hashtags": [
   "#spitzbergen",
@@ -29,5 +31,7 @@
   "Selbstversorgung nötig; Gouverneur kann Personen ohne Arbeit/Wohnung ausweisen (Al Jazeera, The Nation)",
   "Eisbären: > 3.000 auf der Inselgruppe (Planet Wissen); Zählungen beziehen sich teils auf die ganze Barentssee-Population – zu prüfen",
   "Mythos „Sterben verboten“ bewusst weggelassen (kein Gesetz, Bestattungen selten, letzte 2014)"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 63.0
 }
