@@ -3,12 +3,13 @@
  "series": "Wow",
  "nr": 11,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-16",
  "words": 172,
  "cover": {
   "kicker": "WOW",
-  "lines": "Die Grenze|der Tiere."
+  "lines": "Die Grenze|der Tiere.",
+  "time": 7.0
  },
  "hashtags": [
   "#wallacelinie",
@@ -26,5 +27,7 @@
   "Sundaland: Sumatra, Java, Borneo, Bali verbunden in Eiszeiten (Wikipedia Wallacea); Meeresspiegel bis ≈ 120–134 m tiefer",
   "Lombokstraße ≈ 250 m tief (WorldAtlas), Schwelle ≈ 300 m (INSTANT); „fiel wohl nie ganz trocken“ – Studien zu zeitweisen Landbrücken über Nusa Penida existieren (EarthDate) → vorsichtig formuliert",
   "Linie läuft weiter durch die Makassarstraße zwischen Borneo und Sulawesi"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 74.9
 }
