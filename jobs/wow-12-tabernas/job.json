@@ -3,12 +3,13 @@
  "series": "Wow",
  "nr": 12,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-16",
  "words": 168,
  "cover": {
   "kicker": "WOW",
-  "lines": "Europas|einzige|Wüste."
+  "lines": "Europas|einzige|Wüste.",
+  "time": 6.5
  },
  "hashtags": [
   "#tabernas",
@@ -28,6 +29,10 @@
   "Westerndörfer: Mini Hollywood, Fort Bravo/Texas Hollywood, Western Leone (Wikipedia)",
   "> 300 Filme seit den 1950ern (National Geographic, Travelbook); andere Quellen > 500",
   "Lawrence von Arabien (teils Almería), Indiana Jones und der letzte Kreuzzug (Tabernas als Türkei, lex.dk), Game of Thrones Staffel 6 (lex.dk)",
-  "Der Schuh des Manitu in Tabernas gedreht (Jungle World) – zu prüfen (teils auch in Spanien/Almería belegt)"
- ]
+  "Der Schuh des Manitu in Tabernas gedreht (Jungle World) – zu prüfen (teils auch in Spanien/Almería belegt)",
+  "Vergleich Deutschland ≈ 800 mm Niederschlag/Jahr (DWD-Mittel ≈ 790 mm) – zu prüfen",
+  "Lage der Westerndörfer im Video nur ungefähr"
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 69.9
 }
