@@ -3,12 +3,13 @@
  "series": "Wow",
  "nr": 13,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-16",
  "words": 151,
  "cover": {
   "kicker": "WOW",
-  "lines": "Troja gab es|wirklich."
+  "lines": "Troja gab es|wirklich.",
+  "time": 9.0
  },
  "hashtags": [
   "#troja",
@@ -29,5 +30,7 @@
   "1945 von der Roten Armee nach Moskau gebracht, seit 1990ern im Puschkin-Museum (Deutschlandmuseum, SMB)",
   "Neutral: Besitzfrage (Deutschland, Russland, Türkei) nicht bewerten",
   "„Zu tief gegraben“: zugespitzt – Schliemann suchte Homers Troja in der untersten Schicht (Artnet)"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 63.9
 }
