@@ -3,12 +3,13 @@
  "series": "Warum ist",
  "nr": 14,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-16",
  "words": 168,
  "cover": {
   "kicker": "WARUM IST …?",
-  "lines": "Euro, aber|keine EU?"
+  "lines": "Euro, aber|keine EU?",
+  "time": 2.2
  },
  "hashtags": [
   "#montenegro",
@@ -27,5 +28,7 @@
   "Keine eigene Währung, keine eigenen Banknoten (EZB-Erklärseite); keine Mitsprache in der EZB",
   "Kosovo nutzt den Euro ebenfalls einseitig seit 2002 (EZB) – neutral formuliert, ohne Statusaussage",
   "EU-Beitrittsziel 2028 (Berliner Zeitung, Bloomberg) – Stand Ende 2026 prüfen"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 72.6
 }
