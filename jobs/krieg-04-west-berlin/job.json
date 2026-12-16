@@ -1,0 +1,33 @@
+{
+ "title": "West-Berlin: die Insel im Osten",
+ "series": "Krieg auf der Karte",
+ "nr": 4,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-16",
+ "words": 158,
+ "cover": {
+  "kicker": "KRIEG AUF DER KARTE",
+  "lines": "Eine Stadt|als Insel."
+ },
+ "hashtags": [
+  "#westberlin",
+  "#kriegaufderkarte",
+  "#geografie",
+  "#geschichte",
+  "#lernenmitspaß"
+ ],
+ "caption": "Eine Stadt mitten in einem anderen Staat, und zeitweise landete jede Minute ein Flugzeug ✈️ Die Geschichte von West-Berlin. Wusstest du das schon?",
+ "check": [
+  "West-Berlin ≈ 160 km östlich der innerdeutschen Grenze (Wikipedia „West Berlin“)",
+  "Blockade ab 24. Juni 1948: alle Land- und Wasserwege gesperrt (bpb, DHM)",
+  "≈ 2 Mio. Einwohner West-Berlins (migflug: „Zwei-Millionen-Einwohner-Stadt“) – gerundet",
+  "Luftbrücke 26.6.1948–30.9.1949 (USA), letzter britischer Flug 6.10.1949; „über ein Jahr“",
+  "≈ 278.000 Flüge, ≈ 2,3 Mio. t (KAS, migflug); DHM nennt fast 200.000 Flüge/1,5 Mio. t (andere Zählweise) – zu prüfen",
+  "Rekordtag 16.4.1949: 1.398 Flüge, im Schnitt alle 62 s eine Landung (Tagesspiegel)",
+  "Güter: Kohle, Mehl, Milchpulver u. a.; „Rosinenbomber“ (bpb, migflug)",
+  "Blockade-Ende 12. Mai 1949 (KAS)",
+  "Mauer 13.8.1961–9.11.1989, 155 km rund um West-Berlin (berlin.de, Stiftung Berliner Mauer)",
+  "Formulierung „anderer Staat“: DDR erst ab Okt. 1949; 1948 sowjetische Besatzungszone – Hook bezieht sich auf die ganze Zeit, ggf. prüfen"
+ ]
+}
