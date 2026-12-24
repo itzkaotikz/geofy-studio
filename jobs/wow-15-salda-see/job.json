@@ -3,12 +3,13 @@
  "series": "Wow",
  "nr": 15,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 161,
  "cover": {
   "kicker": "WOW",
-  "lines": "Ein Stück Mars|in der Türkei."
+  "lines": "Ein Stück Mars|in der Türkei.",
+  "time": 2
  },
  "hashtags": [
   "#saldasee",
@@ -27,5 +28,7 @@
   "Schutz: Entnahme von Sand und Ton verboten, Besucherzahl an den Weißen Inseln begrenzt, Stand 2021 (Hürriyet Daily News); aktueller Stand zu prüfen",
   "„Türkische Malediven“ (CNN Travel, momondo)",
   "Aussprache: „Dschesero“ und „Pörsewierens“ in ElevenLabs testen"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 65.4
 }
