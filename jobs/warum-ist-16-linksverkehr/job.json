@@ -3,13 +3,13 @@
  "series": "Warum ist",
  "nr": 16,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 156,
  "cover": {
   "kicker": "WARUM IST …?",
   "lines": "Warum fahren|die links?",
-  "time": 3
+  "time": 13.3
  },
  "hashtags": [
   "#linksverkehr",
@@ -27,5 +27,6 @@
   "Britisches Gesetz 1835 (History.com, Worldstandards)",
   "Schweden 3. September 1967, 5 Uhr; Samoa September 2009 (MoneyWeek, 99% Invisible, Hagerty)",
   "Japan war keine britische Kolonie, im Skript nur als Linksfahrer genannt"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant"
 }
