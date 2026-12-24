@@ -1,0 +1,32 @@
+{
+ "title": "Hambach: Der tiefste Punkt Deutschlands",
+ "series": "Wow-Fakten",
+ "nr": 19,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-24",
+ "words": 150,
+ "cover": {
+  "kicker": "WOW-FAKTEN",
+  "lines": "Deutschlands|tiefstes Loch.",
+  "time": 3
+ },
+ "hashtags": [
+  "#hambach",
+  "#wowfakten",
+  "#geografie",
+  "#deutschland",
+  "#lernenmitspaß"
+ ],
+ "caption": "Der tiefste Punkt Deutschlands ist ein Loch, das Menschen gegraben haben ⛏️ Und bald soll es der tiefste See des Landes werden. Wusstest du das schon?",
+ "check": [
+  "Tagebau zwischen Jülich und Kerpen, begonnen 1978, erste Kohle 1984 (RWE, de-academic)",
+  "Bis zu 411 m tief in Spitzenzeiten (RWE); Kölner Dom 157 m, zweimal = 314 m",
+  "Tiefster Punkt: Quellen nennen 293 m (Wikipedia) bis 325 m (Uni Augsburg) unter null, deshalb „rund 300“",
+  "Bagger: fast 100 m hoch, bis 240 m lang (RWE), rund 13.500 t",
+  "Umgesiedelt: u. a. Lich-Steinstraß, Etzweiler, Manheim (KuLaDig, BUND); Wald weitgehend gerodet, Rest bleibt stehen",
+  "Kohleende 2029, Leitung 45 km, Baustart März 2026, Befüllung ab 2030, rund 40 Jahre (RWE, dpa)",
+  "Künftige Tiefe 325 bis 365 m je nach Quelle, Bodensee 251 m",
+  "BUND rechnet mit längerer Befüllung"
+ ]
+}

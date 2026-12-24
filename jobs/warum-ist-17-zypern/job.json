@@ -3,13 +3,13 @@
  "series": "Warum ist",
  "nr": 17,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 151,
  "cover": {
   "kicker": "WARUM IST …?",
   "lines": "Eine Stadt,|zwei Hälften.",
-  "time": 3
+  "time": 6.6
  },
  "hashtags": [
   "#zypern",
@@ -29,5 +29,6 @@
   "Übergänge seit April 2003 (UNFICYP)",
   "Zwei neue Übergänge vereinbart, November/Dezember 2026 (AP, Reuters). VOR DEM POSTEN PRÜFEN",
   "Heikles Thema: Wortwahl bewusst neutral, Bezeichnungen und Karte neutral halten (Norden schraffiert, nicht als eigener Staat)"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant"
 }
