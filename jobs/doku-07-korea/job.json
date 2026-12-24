@@ -5,7 +5,7 @@
  "format": "16:9",
  "platform": "YouTube",
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 930,
  "chapters": [
@@ -44,7 +44,7 @@
  ],
  "youtube_title": "Ein Volk, zwei Welten: Die gefährlichste Grenze der Welt",
  "cover": {
-  "time": 6.0,
+  "time": 243.5,
   "kicker": "GEOFY DOKU #7",
   "lines": "Die tödliche|Grenze."
  },
@@ -63,5 +63,6 @@
   "2024: Straßen und Bahnlinien gesprengt; Verfassung ohne Wiedervereinigung, laut Dokument seit März 2026",
   "Minenexplosion 21.9.2026, drei Verletzte; Süden und UN-Kommando beschuldigen Norden, Norden bestreitet. VOR UPLOAD AKTUELLEN STAND PRÜFEN",
   "6.168 Arten im DMZ-Gebiet (National Institute of Ecology)"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant"
 }

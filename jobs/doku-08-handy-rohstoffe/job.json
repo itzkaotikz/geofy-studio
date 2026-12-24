@@ -1,0 +1,63 @@
+{
+ "title": "Der geheime Kampf um dein Handy",
+ "series": "Geofy Doku",
+ "nr": 8,
+ "format": "16:9",
+ "platform": "YouTube",
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-24",
+ "words": 854,
+ "chapters": [
+  {
+   "title": "Kapitel 1 – Die Welt in deiner Hand",
+   "start": 0
+  },
+  {
+   "title": "Kapitel 2 – Kobalt: Das blaue Metall",
+   "start": 3
+  },
+  {
+   "title": "Kapitel 3 – Coltan: Die Mine der Rebellen",
+   "start": 8
+  },
+  {
+   "title": "Kapitel 4 – Lithium: Das weiße Gold",
+   "start": 12
+  },
+  {
+   "title": "Kapitel 5 – Seltene Erden: Die stärkste Waffe",
+   "start": 16
+  },
+  {
+   "title": "Kapitel 6 – Als China den Hahn zudrehte",
+   "start": 19
+  },
+  {
+   "title": "Kapitel 7 – Der Wettlauf",
+   "start": 22
+  },
+  {
+   "title": "Kapitel 8 – Der Schatz in der Schublade",
+   "start": 25
+  }
+ ],
+ "youtube_title": "Der geheime Kampf um dein Handy",
+ "cover": {
+  "time": 6.0,
+  "kicker": "GEOFY DOKU #8",
+  "lines": "Kampf um|dein Handy."
+ },
+ "check": [
+  "Bis zu 60 Elemente je Handy (Chemistry World); andere Quellen 70+",
+  "Kobalt: Kongo 73 % der Förderung 2025 (USGS, Cobalt Institute), China 79 % der Raffination 2025; Exportverbot ab 22.2.2025, Quote seit 16.10.2025 (96.600 t je 2026 und 2027)",
+  "Handabbau/Kinderarbeit: Berichte von Hilfsorganisationen (Save the Children, Humanium); Anteil schwankt, deshalb keine Zahl",
+  "Rubaya: >15 % des Tantals weltweit, M23 seit 2024, Ruanda weist Vorwürfe zurück; Hangrutsch 28.1.2026 mit über 200 Toten (AP, Reuters, Argus). Zweiter Einsturz 3.3.2026, Opferzahl umstritten, daher weggelassen. VOR UPLOAD PRÜFEN",
+  "Lithium-Dreieck 64 von 150 Mio. t = rund 43 % (USGS 2026); Australien 92.000 t 2025 größter Förderer; Deutschland 8,9 Mio. t (gemessen und angezeigt), Australien 10 Mio. t",
+  "Seltene Erden 2024: rund 60 % Förderung, 94 % Magnete (IEA); Raffination 2025 auf rund 85 % gesunken",
+  "2010 Japan: Lieferstopp umstritten (CEPR, Keio), China bestritt ihn; Preis rund ×10 in einem Jahr (WEF)",
+  "April 2025: Kontrollen für sieben Seltene Erden, gelten laut S&P (1.12.2026) weiter; Autohersteller drosselten Produktion (IEA). VOR UPLOAD AKTUELLEN STAND PRÜFEN",
+  "Vulcan Energy: 24.000 t Lithiumhydroxid im Jahr, rund 500.000 E-Autos, Start zweites Halbjahr 2028 geplant",
+  "167 Mio. ungenutzte Handys (Bitkom, 15.4.2026)"
+ ]
+}
