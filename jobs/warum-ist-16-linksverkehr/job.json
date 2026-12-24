@@ -1,0 +1,31 @@
+{
+ "title": "Warum fahren manche Länder links?",
+ "series": "Warum ist das so?",
+ "nr": 16,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-24",
+ "words": 156,
+ "cover": {
+  "kicker": "WARUM IST DAS SO?",
+  "lines": "Warum fahren|die links?",
+  "time": 3
+ },
+ "hashtags": [
+  "#linksverkehr",
+  "#warumistdasso",
+  "#geografie",
+  "#geschichte",
+  "#lernenmitspaß"
+ ],
+ "caption": "Rund ein Drittel der Menschheit fährt links 🚗 Der Grund könnte bis ins Mittelalter zurückreichen. Wusstest du das schon?",
+ "check": [
+  "Rund ein Drittel der Weltbevölkerung (Worldstandards 35 %, AAA, Frommers ≈ 30 %)",
+  "Rund 70 Länder: Quellen schwanken zwischen 60 und 75, je nachdem ob Gebiete mitzählen",
+  "Schwerthand-Erklärung ist verbreitet, aber nicht gesichert, deshalb „eine Erklärung“",
+  "Napoleon verbreitete den Rechtsverkehr in eroberten Gebieten (Motor1, Worldstandards)",
+  "Britisches Gesetz 1835 (History.com, Worldstandards)",
+  "Schweden 3. September 1967, 5 Uhr; Samoa September 2009 (MoneyWeek, 99% Invisible, Hagerty)",
+  "Japan war keine britische Kolonie, im Skript nur als Linksfahrer genannt"
+ ]
+}

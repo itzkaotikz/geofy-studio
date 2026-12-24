@@ -3,13 +3,13 @@
  "series": "Wow-Fakten",
  "nr": 18,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 160,
  "cover": {
   "kicker": "WOW-FAKTEN",
   "lines": "Hafenstadt|ohne Meer.",
-  "time": 3
+  "time": 6.2
  },
  "hashtags": [
   "#ephesos",
@@ -26,5 +26,6 @@
   "Stadt um 287 v. Chr. unter Lysimachos verlegt, Häfen mehrfach verlegt (academia.edu, Brückner/Stock)",
   "Kanal rund 6,1 km lang; 1. Etappe laut AKP Izmir fertig, 2. Etappe lief im Dezember 2025; kein Fertigstellungstermin gefunden. VOR DEM POSTEN PRÜFEN",
   "Der Niedergang hatte mehrere Ursachen, der verlandete Hafen war eine wichtige"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant"
 }
