@@ -3,12 +3,13 @@
  "series": "Warum ist",
  "nr": 15,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 153,
  "cover": {
   "kicker": "WARUM IST …?",
-  "lines": "Grönland ist|dänisch.|Warum?"
+  "lines": "Grönland ist|dänisch?",
+  "time": 3.3
  },
  "hashtags": [
   "#grönland",
@@ -28,5 +29,7 @@
   "1953 Ende des Kolonialstatus, 1979 Autonomie, 2009 Selbstverwaltung; Unabhängigkeit per Referendum + Zustimmung des dänischen Parlaments (Reuters)",
   "2026: Krise nach US-Drohungen, Abkommen am 22. September 2026 unterzeichnet, im November von beiden Parlamenten gebilligt (AP). AKTUELL: vor dem Posten Stand prüfen",
   "Neutral halten: keine Wertung zu USA, Dänemark oder Unabhängigkeit"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 70.1
 }
