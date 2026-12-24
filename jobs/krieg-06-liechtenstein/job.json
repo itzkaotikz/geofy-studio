@@ -3,12 +3,13 @@
  "series": "Krieg auf der Karte",
  "nr": 6,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 158,
  "cover": {
   "kicker": "KRIEG AUF DER KARTE",
-  "lines": "80 gingen.|81 kamen|zurück."
+  "lines": "80 gingen,|81 kamen heim.",
+  "time": 5.0
  },
  "hashtags": [
   "#liechtenstein",
@@ -26,5 +27,7 @@
   "81. Mann ist eine LEGENDE: österreichischer Verbindungsoffizier (laut Historiker Peter Geiger am glaubwürdigsten), italienischer Überläufer oder Bauer (TheCollector, Wikipedia) → im Skript als Legende gekennzeichnet",
   "Armee aufgelöst 12. Februar 1868, seither keine (Wikipedia); im Skript „zwei Jahre später“",
   "Grenze zu Italien: Das Joch lag 1866 an der Grenze Tirol (Österreich)–Lombardei (Italien); heute liegt es ganz in Italien → im Video die Grenze von 1866 kennzeichnen"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 66.6
 }
