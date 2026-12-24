@@ -1,0 +1,67 @@
+{
+ "title": "Ein Volk, zwei Welten",
+ "series": "Geofy Doku",
+ "nr": 7,
+ "format": "16:9",
+ "platform": "YouTube",
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-24",
+ "words": 930,
+ "chapters": [
+  {
+   "title": "Kapitel 1 – Vier Kilometer",
+   "start": 0
+  },
+  {
+   "title": "Kapitel 2 – Dreißig Minuten",
+   "start": 3
+  },
+  {
+   "title": "Kapitel 3 – Der Krieg",
+   "start": 7
+  },
+  {
+   "title": "Kapitel 4 – Ein Krieg ohne Ende",
+   "start": 11
+  },
+  {
+   "title": "Kapitel 5 – Der Baum, der fast einen Krieg auslöste",
+   "start": 15
+  },
+  {
+   "title": "Kapitel 6 – Zwei Welten",
+   "start": 18
+  },
+  {
+   "title": "Kapitel 7 – Die Millionenstadt an der Front",
+   "start": 23
+  },
+  {
+   "title": "Kapitel 8 – Was bleibt?",
+   "start": 26
+  }
+ ],
+ "youtube_title": "Ein Volk, zwei Welten: Die gefährlichste Grenze der Welt",
+ "cover": {
+  "time": 6.0,
+  "kicker": "GEOFY DOKU #7",
+  "lines": "Die tödliche|Grenze."
+ },
+ "check": [
+  "DMZ 250 km × 4 km, seit 27.7.1953, kein Friedensvertrag (Wikipedia, NASA)",
+  "Rusk und Bonesteel, August 1945, National-Geographic-Karte (National Geographic); „30 Minuten“ stammt aus Überlieferung, Datum je nach Quelle 10. oder 14. August",
+  "Krieg: fast 3 Mio. Tote, mehrheitlich Zivilisten, Seoul viermal erobert (Korea JoongAng Daily); andere Schätzungen 3–4 Mio.",
+  "Minen: rund 1,2 Mio. Süd + 0,8 Mio. Nord, Schätzung vor 2018 (EBSCO)",
+  "Vier Tunnel, dritter rund 52 km von Seoul; Norden weist Verantwortung zurück",
+  "Fahnenmast Kijong-dong 160 m (Wikipedia), Kölner Dom 157 m",
+  "18.8.1976: zwei US-Offiziere getötet; Operation Paul Bunyan am 21.8.",
+  "Einkommen 28,1-fach (Bank of Korea für 2025, veröffentlicht Juli/Dezember 2026); bis Mitte der 1970er ähnlich",
+  "34.600 Geflüchtete bis Mitte 2026; 134.516 registrierte getrennte Familienmitglieder, 75 % verstorben (Stand 31.12.2025)",
+  "Flucht am 13.11.2017: Jeep, Graben, mindestens fünf Treffer, überlebt (NPR, UN-Kommando-Video)",
+  "Großraum Seoul ab rund 40 km, rund die Hälfte der Bevölkerung; knapp 6.000 Geschütze in Reichweite südkoreanischer Ballungsräume (RAND)",
+  "2024: Straßen und Bahnlinien gesprengt; Verfassung ohne Wiedervereinigung, laut Dokument seit März 2026",
+  "Minenexplosion 21.9.2026, drei Verletzte; Süden und UN-Kommando beschuldigen Norden, Norden bestreitet. VOR UPLOAD AKTUELLEN STAND PRÜFEN",
+  "6.168 Arten im DMZ-Gebiet (National Institute of Ecology)"
+ ]
+}
