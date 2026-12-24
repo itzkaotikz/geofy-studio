@@ -3,12 +3,13 @@
  "series": "Grenz-Kuriositäten",
  "nr": 13,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 154,
  "cover": {
   "kicker": "GRENZ-KURIOSITÄTEN",
-  "lines": "Roms Grenze|in Deutschland."
+  "lines": "Roms Grenze|in Deutschland.",
+  "time": 3.2
  },
  "hashtags": [
   "#limes",
@@ -27,5 +28,6 @@
   "Aufgegeben um 260 n. Chr. (lpb Rheinland-Pfalz)",
   "„Teufelsmauer“: Volksmund für die Steinmauer in Raetien (Planet Wissen)",
   "UNESCO-Welterbe seit 2005 (UNESCO Management-Plan)"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant"
 }

@@ -1,0 +1,30 @@
+{
+ "title": "Ephesos: Die Hafenstadt ohne Meer",
+ "series": "Wow-Fakten",
+ "nr": 18,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-24",
+ "words": 160,
+ "cover": {
+  "kicker": "WOW-FAKTEN",
+  "lines": "Hafenstadt|ohne Meer.",
+  "time": 3
+ },
+ "hashtags": [
+  "#ephesos",
+  "#wowfakten",
+  "#geografie",
+  "#türkei",
+  "#lernenmitspaß"
+ ],
+ "caption": "Diese Stadt war einer der wichtigsten Häfen der Antike 🏛️ Heute liegt sie rund sechs Kilometer vom Meer entfernt. Wusstest du das schon?",
+ "check": [
+  "Bedeutende Hafenstadt der Römerzeit (Uni Köln, Dissertation Stock; UNESCO)",
+  "Heute rund 6 km vom Meer (academia.edu 941594, arXiv 1110.5849); etwa 70 km südlich von Izmir (Stock 2013)",
+  "Verlandung durch den Kaystros / Küçük Menderes, Küste wandert nach Westen (Delile 2015, Brückner/Stock)",
+  "Stadt um 287 v. Chr. unter Lysimachos verlegt, Häfen mehrfach verlegt (academia.edu, Brückner/Stock)",
+  "Kanal rund 6,1 km lang; 1. Etappe laut AKP Izmir fertig, 2. Etappe lief im Dezember 2025; kein Fertigstellungstermin gefunden. VOR DEM POSTEN PRÜFEN",
+  "Der Niedergang hatte mehrere Ursachen, der verlandete Hafen war eine wichtige"
+ ]
+}
