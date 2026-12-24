@@ -1,0 +1,31 @@
+{
+ "title": "Island wächst jedes Jahr",
+ "series": "Wow",
+ "nr": 17,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-24",
+ "words": 160,
+ "cover": {
+  "kicker": "WOW",
+  "lines": "Dieses Land|reißt auf."
+ },
+ "hashtags": [
+  "#island",
+  "#wow",
+  "#geografie",
+  "#vulkan",
+  "#lernenmitspaß"
+ ],
+ "caption": "In Island kannst du zwischen zwei Erdplatten spazieren gehen 🌋 Und jedes Jahr wird der Abstand größer. Wusstest du das schon?",
+ "check": [
+  "Platten driften ≈ 2 cm pro Jahr (Nationalpark Thingvellir, Wikipedia Silfra); Bewegung in Grabenzonen ruckartig bei Beben",
+  "100 Jahre × 2 cm = 2 m (Rechnung)",
+  "Mittelatlantischer Rücken läuft durch Island (Guide to Iceland, Der Standard)",
+  "Genau genommen gibt es dort noch eine Mikroplatte (Hreppar), Silfra liegt zwischen ihr und Nordamerika (thingvellir.is) → Skript sagt nur „tiefe Risse im Boden“",
+  "Althing um 930 (USGS, Wikipedia); „eines der ältesten der Welt“ allgemein üblich",
+  "Reykjanes: fast 800 Jahre keine Ausbrüche, seit 2021 zwölf (Guide to Iceland, Stand Mai 2026; vol.at) → „mehr als zehnmal“",
+  "Lava füllt die Lücke, Island wächst: allgemeine Geologie, noch ohne eigene Quelle – zu prüfen",
+  "Aussprache: Thingvellir „Thingwettlir“, Reykjanes „Räikjanes“, Althing „Allthing“"
+ ]
+}
