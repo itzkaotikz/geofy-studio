@@ -1,0 +1,31 @@
+{
+ "title": "Zwei Monate ohne Sonne",
+ "series": "Wow",
+ "nr": 14,
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2026-12-24",
+ "words": 167,
+ "cover": {
+  "kicker": "WOW",
+  "lines": "Zwei Monate|ohne Sonne."
+ },
+ "hashtags": [
+  "#polarnacht",
+  "#wow",
+  "#geografie",
+  "#alaska",
+  "#lernenmitspaß"
+ ],
+ "caption": "In dieser Stadt geht die Sonne über zwei Monate lang nicht auf 🌑 Und trotzdem leben hier rund 5.000 Menschen. Wusstest du das schon?",
+ "check": [
+  "2026: letzter Sonnenuntergang 18.11.2026, nächster Aufgang um den 22./23.1.2027 (WorldAtlas, FOX Weather), ≈ 65 Tage",
+  "Einwohner 4.927 (Zensus 2020, Wikipedia), andere Quellen 4.300–4.600 → „rund 5.000“",
+  "Nördlichste Stadt der USA; bis 2016 Barrow (Wikipedia, NPR)",
+  "Bürgerliche Dämmerung für einige Stunden (FOX Weather)",
+  "Sommer: Sonne geht 10. Mai bis 2. August nicht unter (Travel Alaska)",
+  "Keine Straßenverbindung; Fracht im Sommer auch per Schiff (WorldAtlas, Wikivoyage)",
+  "Besiedlung seit ≈ 800 n. Chr. (Travel Alaska) bzw. > 1.500 Jahre (Wikipedia) → vorsichtig „über 1.000“",
+  "Aussprache für ElevenLabs: „Utkiahwik“ eintippen; script.txt behält Utqiagvik für die Untertitel"
+ ]
+}
