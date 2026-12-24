@@ -5,7 +5,7 @@
  "format": "16:9",
  "platform": "YouTube",
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 854,
  "chapters": [
@@ -44,7 +44,7 @@
  ],
  "youtube_title": "Der geheime Kampf um dein Handy",
  "cover": {
-  "time": 6.0,
+  "time": 9.0,
   "kicker": "GEOFY DOKU #8",
   "lines": "Kampf um|dein Handy."
  },
@@ -59,5 +59,6 @@
   "April 2025: Kontrollen für sieben Seltene Erden, gelten laut S&P (1.12.2026) weiter; Autohersteller drosselten Produktion (IEA). VOR UPLOAD AKTUELLEN STAND PRÜFEN",
   "Vulcan Energy: 24.000 t Lithiumhydroxid im Jahr, rund 500.000 E-Autos, Start zweites Halbjahr 2028 geplant",
   "167 Mio. ungenutzte Handys (Bitkom, 15.4.2026)"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant"
 }
