@@ -3,12 +3,13 @@
  "series": "Wow",
  "nr": 17,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 160,
  "cover": {
   "kicker": "WOW",
-  "lines": "Dieses Land|reißt auf."
+  "lines": "Dieses Land|reißt auf.",
+  "time": 5
  },
  "hashtags": [
   "#island",
@@ -25,7 +26,9 @@
   "Genau genommen gibt es dort noch eine Mikroplatte (Hreppar), Silfra liegt zwischen ihr und Nordamerika (thingvellir.is) → Skript sagt nur „tiefe Risse im Boden“",
   "Althing um 930 (USGS, Wikipedia); „eines der ältesten der Welt“ allgemein üblich",
   "Reykjanes: fast 800 Jahre keine Ausbrüche, seit 2021 zwölf (Guide to Iceland, Stand Mai 2026; vol.at) → „mehr als zehnmal“",
-  "Lava füllt die Lücke, Island wächst: allgemeine Geologie, noch ohne eigene Quelle – zu prüfen",
+  "Lava füllt die Lücke: belegt (CBC: neues Magma füllt den Spalt; Lehrbuch Minnesota State: Magma füllt auf und wird zu neuer Kruste)",
   "Aussprache: Thingvellir „Thingwettlir“, Reykjanes „Räikjanes“, Althing „Allthing“"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 64.7
 }
