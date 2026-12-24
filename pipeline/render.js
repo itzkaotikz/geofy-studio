@@ -46,8 +46,8 @@ const url = `http://localhost:${PORT}/pipeline/page.html?job=${encodeURIComponen
     fs.writeFileSync(path.join(OUT, 'cover.png'), Buffer.from(d.split(',')[1], 'base64')); const cw = await p.evaluate(() => window.COVER_WARN || ''); if (cw === 'zu lang') console.warn('WARNUNG Cover: eine Zeile ist zu lang und wird gestaucht. Bitte kürzen (Faustregel 9:16: höchstens ca. 15 Zeichen pro Zeile).'); else if (cw) console.warn('Hinweis Cover: Überschrift ' + cw + ', damit nichts gestaucht wird.'); console.log('cover ok');
   } else {
     const fps = +arg || 30; const n = Math.ceil(info.total * fps);
-    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(fps), '-movflags', '+faststart', path.join(OUT, 'silent.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
-    for (let f = 0; f < n; f++) {
+    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(fps), '-movflags', '+faststart', path.join(OUT, process.env.OUTFILE || 'silent.mp4')], { stdio: ['pipe', 'inherit', 'inherit'] });
+    for (let f = +(process.env.START || 0); f < n; f++) { // START/OUTFILE: abgebrochenen Render ab Bild START fortsetzen
       const d = await p.evaluate(t => frame(t), f / fps);
       if (!ff.stdin.write(Buffer.from(d.split(',')[1], 'base64'))) await new Promise(r => ff.stdin.once('drain', r));
       if (f % 300 === 0) console.log('frame', f, '/', n);

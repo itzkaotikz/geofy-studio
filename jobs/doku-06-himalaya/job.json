@@ -5,7 +5,7 @@
  "format": "16:9",
  "platform": "YouTube",
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 953,
  "chapters": [
@@ -42,11 +42,11 @@
    "start": 28
   }
  ],
- "youtube_title": "Wie der Himalaya die Welt formt | Monsun, Mount Everest, Flüsse und Grenzen",
+ "youtube_title": "Warum liegen Meerestiere auf dem Mount Everest?",
  "cover": {
-  "time": 6.0,
+  "time": 12.2,
   "kicker": "GEOFY DOKU #6",
-  "lines": "Das Gebirge,|das die Welt|formt."
+  "lines": "Meerestiere|auf dem|Everest?"
  },
  "check": [
   "Fossilien von Meerestieren am Everest-Gipfel (Eos); Höhe 8.848,86 m (Nepal/China 2020)",
@@ -63,5 +63,7 @@
   "EPAS1-Variante von Denisova-Menschen (Nature 2014)",
   "Heute 4–6 cm pro Jahr (Geological Society)",
   "Nepal 2015: M 7,8, 8.962 Tote; Kathmandu über 1,5 m nach Süden"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant",
+ "duration": 398.17
 }
