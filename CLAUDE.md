@@ -58,7 +58,7 @@ Details: `pipeline/README.md` (job.json-Felder, Skript- und Tempo-Regeln). Vault
 
 ### Skript
 - **Ziel ≈ 65 s, also rund 160–175 Wörter inkl. Outro** (Längen-Regel seit 2026-11-27), höchstens 185 (ElevenLabs „Lennart – Energetic“ ≈ 2,4–2,6 Wörter/s; 194 Wörter ergaben 81 s).
-  **Stimme „Christian Plasa – Dynamic and Vibrant“ (seit Dez. 2026): ≈ 2,15–2,4 Wörter/s**, langsamer bei vielen Zahlen/Jahreszahlen (West-Berlin: 158 Wörter = 73,5 s; Spitzbergen: 146 Wörter = 61,5 s) → **ca. 150–160 Wörter** inkl. Outro, bei vielen Zahlen eher 150.
+  **Stimme „Christian Plasa – Dynamic and Vibrant“ (seit Dez. 2026): ≈ 2,15–2,4 Wörter/s**, langsamer bei vielen Zahlen/Jahreszahlen (West-Berlin: 158 Wörter = 73,5 s; Spitzbergen: 146 Wörter = 61,5 s; Polarnacht: 158 Wörter = nur 57,7 s, also 2,7 Wörter/s) → **ca. 155–165 Wörter** inkl. Outro, bei vielen Zahlen eher 150. Kommt das Video unter 60 s: Stimme mit `atempo=0.96` leicht verlangsamen.
   Notlösung bei Überlänge: Stimme mit ffmpeg `atempo=1.04` um 4 % beschleunigen.
 - Mindestens knapp über 60 s, höchstens 75 s. Über 60 s zählt für Creator Rewards. **Über 75 s warnen.**
 - **Hook in den ersten 2 Sekunden**: überraschende Behauptung, Szenario oder offene Frage. Keine Begrüßung, kein „Heute geht es um …“.

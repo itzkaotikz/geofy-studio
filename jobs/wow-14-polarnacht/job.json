@@ -3,12 +3,13 @@
  "series": "Wow",
  "nr": 14,
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-24",
  "words": 158,
  "cover": {
   "kicker": "WOW",
-  "lines": "Zwei Monate|ohne Sonne."
+  "lines": "Zwei Monate|ohne Sonne.",
+  "time": 8.6
  },
  "hashtags": [
   "#polarnacht",
@@ -27,5 +28,7 @@
   "Keine Straßenverbindung; Fracht im Sommer auch per Schiff (WorldAtlas, Wikivoyage)",
   "Besiedlung seit ≈ 800 n. Chr. (Travel Alaska) bzw. > 1.500 Jahre (Wikipedia) → vorsichtig „über 1.000“",
   "Aussprache für ElevenLabs: „Utkiahwik“ eintippen; script.txt behält Utqiagvik für die Untertitel"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant (atempo 0.96)",
+ "duration": 61.7
 }
