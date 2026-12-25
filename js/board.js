@@ -1,4 +1,5 @@
-// Geofy Studio – Content-Pipeline (Board). Liest jobs/ aus dem GitHub-Repo, lädt Stimmen hoch, zeigt fertige Videos.
+// Geofy Studio – Content-Pipeline (Board). Liest jobs/ aus dem GitHub-Repo und zeigt Skripte, Captions und fertige Videos.
+// Kein Stimmen-Upload mehr (2026-12-25): Das Repo ist öffentlich, MP3s gehören nicht hinein.
 (() => {
   const OWNER = 'itzkaotikz', REPO = 'geofy-studio', BRANCH = 'main';
   const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
@@ -22,10 +23,9 @@
   }
   async function putFile(path, b64, message, sha) {
     const r = await fetch(`${API}/contents/${path}`, { method: 'PUT', headers: { ...hdr(), 'Content-Type': 'application/json' }, body: JSON.stringify({ message, content: b64, branch: BRANCH, ...(sha ? { sha } : {}) }) });
-    if (!r.ok) { const t = await r.text(); throw new Error(r.status === 401 || r.status === 403 ? 'Kein Schreibrecht: Token prüfen (Contents: Read and write)' : 'Upload fehlgeschlagen (' + r.status + ') ' + t.slice(0, 120)); }
+    if (!r.ok) { const t = await r.text(); throw new Error(r.status === 401 || r.status === 403 ? 'Kein Schreibrecht: Token prüfen (Contents: Read and write)' : 'Speichern fehlgeschlagen (' + r.status + ') ' + t.slice(0, 120)); }
     return r.json();
   }
-  async function sha(path) { const r = await fetch(`${API}/contents/${path}?ref=${BRANCH}`, { headers: hdr() }); return r.ok ? (await r.json()).sha : null; }
 
   function captions(j) {
     const tags = (j.hashtags || []).join(' '), cap = (j.caption || '').trim();
@@ -62,8 +62,7 @@
       if (j.error) h += `<p class="berr">${esc(j.error)}</p>`;
       if (['skript', 'wartet-auf-stimme', 'idee'].includes(j.status) || !j.release) {
         h += `<div class="acts">${copyBtn(script, 'Skript kopieren (für ElevenLabs)')}</div><pre>${esc(script)}</pre>
-          <label class="btn" style="align-self:flex-start">MP3 hochladen<input type="file" accept="audio/mpeg,.mp3" hidden data-up></label>
-          <p class="bhint" data-upinfo>${token ? 'Nach dem Hochladen startet die Produktion automatisch.' : 'Zum Hochladen unten den GitHub-Schlüssel eintragen.'}</p>`;
+          <p class="bhint">Stimme: MP3 in den Claude-Chat geben oder am Mac in den Ordner eingang/ legen.</p>`;
       }
       if (j.release) {
         h += `<div class="acts"><a class="btn" href="${rel}${slug}.mp4" download>Video laden</a><a class="btn ghost" href="${rel}cover_${slug}.png" download>Cover laden</a><a class="mini" href="${esc(j.release)}" target="_blank" rel="noopener">Alle Dateien</a></div>`;
@@ -73,23 +72,9 @@
       if ((j.check || []).length) h += `<div class="bcap"><h4>Vor dem Posten prüfen</h4><pre>${esc(j.check.map(c => '– ' + c).join('\n'))}</pre></div>`;
       h += `<div class="acts"><button type="button" class="mini" data-prev>Live-Vorschau (ohne Ton)</button></div><div data-prevbox></div>`;
       body.innerHTML = h;
-      body.querySelector('[data-up]')?.addEventListener('change', e => upload(d, e.target.files[0]));
       body.querySelector('[data-pub]')?.addEventListener('click', () => setStatus(d, 'veroeffentlicht'));
       body.querySelector('[data-prev]').addEventListener('click', () => { body.querySelector('[data-prevbox]').innerHTML = `<iframe class="bprev" title="Vorschau" src="pipeline/page.html?job=${encodeURIComponent(slug)}&play=1&timing=1"></iframe>`; });
     } catch (e) { body.innerHTML = `<p class="berr">${esc(e.message)}</p>`; }
-  }
-  async function upload(d, f) {
-    const info = d.querySelector('[data-upinfo]');
-    if (!f) return; if (!token) { info.textContent = 'Bitte zuerst unten den GitHub-Schlüssel speichern.'; $('bTokenBox').open = true; return; }
-    if (f.size > 20e6) { info.textContent = 'Die Datei ist größer als 20 MB.'; return; }
-    try {
-      info.textContent = 'Lade hoch …';
-      const buf = new Uint8Array(await f.arrayBuffer()); let s = ''; for (let i = 0; i < buf.length; i += 0x8000) s += String.fromCharCode.apply(null, buf.subarray(i, i + 0x8000));
-      const slug = d.dataset.slug, p = `jobs/${slug}/voice.mp3`;
-      await putFile(p, btoa(s), `Stimme: ${slug}`, await sha(p));
-      info.textContent = 'Hochgeladen. Die Produktion läuft jetzt, in etwa 5–10 Minuten ist das Video hier.';
-      setTimeout(load, 4000);
-    } catch (e) { info.textContent = e.message; }
   }
   async function setStatus(d, st) {
     try { const j = d._job; j.status = st; await putFile(`jobs/${d.dataset.slug}/job.json`, b64enc(JSON.stringify(j, null, 1)), `Job ${d.dataset.slug}: ${st}`, d._sha); load(); }

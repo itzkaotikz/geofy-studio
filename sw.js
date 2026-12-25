@@ -1,5 +1,5 @@
 // Geofy Studio service worker: app works offline, and always picks up the newest version when online.
-const VERSION = 'geofy-2.1.0';
+const VERSION = 'geofy-2.1.1';
 const SHELL = ['./', 'index.html', 'js/app.js', 'js/kv-engine.js', 'js/align.js', 'js/wissen.js', 'js/board.js', 'manifest.webmanifest'];
 const STATIC = ['vendor/d3.min.js', 'vendor/mp4-muxer.min.js', 'data/world.json', 'data/places.json',
   'fonts/BricolageGrotesque.ttf', 'fonts/HankenGrotesk.ttf', 'fonts/JetBrainsMono.ttf',

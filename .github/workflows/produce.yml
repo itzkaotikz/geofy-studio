@@ -1,9 +1,6 @@
 name: Video produzieren
-# Läuft, sobald eine Stimme (jobs/<slug>/voice.mp3) hochgeladen wird, oder per Hand mit einem Job-Namen.
+# Automatischer Start abgeschaltet (2026-12-25): Stimmen gehören nicht ins öffentliche Repo. Nur noch per Hand mit einem Job-Namen.
 on:
-  push:
-    branches: [main]
-    paths: ['jobs/*/voice.mp3']
   workflow_dispatch:
     inputs:
       slug:

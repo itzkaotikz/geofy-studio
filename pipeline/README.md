@@ -3,8 +3,8 @@
 So entsteht ein Wissensvideo:
 
 1. **Job anlegen** (auf Zuruf: „neue Skripte“ an Claude, kein automatischer Nachschub): Ordner `jobs/<slug>/` mit `job.json`, `script.txt`, `story.js`, `geo.json`. Status `wartet-auf-stimme`.
-2. **Stimme**: Skript in ElevenLabs einsprechen (Stimme *Lennart – Energetic*, Modell eleven v4). Die MP3 im Studio unter **Pipeline** hochladen. Sie landet als `jobs/<slug>/voice.mp3` im Repo.
-3. **Produktion** (GitHub Action `produce.yml`, startet automatisch): Timing → Video (Satellitenstil, 30 fps) → Soundeffekte → Mix (−14 LUFS) → Cover → Captions. Das Ergebnis kommt als Release `video-<slug>`, und `job.json` springt auf `fertig`.
+2. **Stimme**: Skript in ElevenLabs einsprechen. Die MP3 in den Claude-Chat geben oder am Mac in `eingang/<Thema>/` legen. **Nie ins Repo**, es ist öffentlich (Upload im Board seit 2026-12-25 abgeschaltet).
+3. **Produktion** (im Claude-Chat oder am Mac mit `pipeline/render_thema.sh`; die GitHub Action `produce.yml` startet nicht mehr automatisch): Timing → Video (Satellitenstil, 30 fps) → Soundeffekte → Mix (−14 LUFS) → Cover → Captions. Das Ergebnis kommt als Release `video-<slug>`, und `job.json` springt auf `fertig`.
 4. **Posten**: Im Board Video und Cover laden, Captions kopieren und danach „Als veröffentlicht markieren“ antippen.
 
 Lokal produzieren: `pipeline/run_job.sh <slug>` (braucht ffmpeg, numpy und playwright).

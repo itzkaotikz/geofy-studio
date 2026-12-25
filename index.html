@@ -175,7 +175,7 @@ select#channel{width:auto;padding:6px 10px;font-size:13px}
   <div id="mode-board" class="mode" role="tabpanel" aria-labelledby="tab-board" hidden>
     <section class="sec" aria-labelledby="h-board">
       <div class="sec-head"><h2 id="h-board">Content-Pipeline</h2><span class="tag" id="bUpdated"></span></div>
-      <p class="bhint">Skript in ElevenLabs einsprechen, MP3 hier hochladen. Video, Cover und Captions entstehen danach automatisch, das dauert etwa 5–10 Minuten.</p>
+      <p class="bhint">Übersicht aller Folgen mit Skript, Caption und Stand. Skript in ElevenLabs einsprechen, dann die MP3 in den Claude-Chat geben oder am Mac in den Ordner eingang/ legen.</p>
       <div class="bstats" id="bStats"></div>
       <div class="seg" id="bFilter" role="group" aria-label="Filter">
         <button type="button" data-f="offen" aria-pressed="true">Offen</button>
@@ -187,7 +187,7 @@ select#channel{width:auto;padding:6px 10px;font-size:13px}
     </section>
     <section class="sec" aria-labelledby="h-btoken">
       <details class="help" id="bTokenBox"><summary id="h-btoken">Verbindung zu GitHub</summary>
-        <p>Zum Hochladen braucht die App einmalig einen GitHub-Schlüssel (Fine-grained Token): nur für das Repository <code>geofy-studio</code>, Berechtigung <code>Contents: Read and write</code>, Ablauf z. B. 90 Tage. Er wird nur auf diesem Gerät gespeichert, nicht im Repository.</p>
+        <p>Um Folgen als veröffentlicht zu markieren, braucht die App einmalig einen GitHub-Schlüssel (Fine-grained Token): nur für das Repository <code>geofy-studio</code>, Berechtigung <code>Contents: Read and write</code>, Ablauf z. B. 90 Tage. Er wird nur auf diesem Gerät gespeichert, nicht im Repository.</p>
         <div class="row"><input id="bToken" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub-Token"><button type="button" class="btn" id="bTokenSave">Speichern</button></div>
         <p class="bhint" id="bTokenInfo"></p>
       </details>
