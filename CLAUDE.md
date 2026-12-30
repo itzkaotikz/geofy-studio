@@ -103,6 +103,8 @@ Details: `pipeline/README.md` (job.json-Felder, Skript- und Tempo-Regeln). Vault
 - **Überschrift nicht stauchen (Feedback 2026-12-08):** Zeilen kurz halten, im 9:16-Cover höchstens ca. **15 Zeichen pro Zeile** (lieber 4 kurze Zeilen als 3 lange, z. B. „1985 gab es|sie noch. Heute|verschwunden.“ statt „1985 gab es sie noch.“). Catchy bleibt Priorität. `render.js cover` verkleinert die Schrift bei Bedarf und warnt, wenn eine Zeile trotzdem gestaucht würde: dann kürzen.
 - **Ohne Chips** rendern (kein Geisterlabel), Überschrift darf keine Karteninhalte verdecken, Frame passend wählen (`cover.time` in job.json).
 
+- **YouTube-Thumbnails ruhig halten (Feedback 2026-12-30):** ein helles, realistisches Motiv, 2 bis 5 Wörter in Creme, nur der Punkt in Pink, kleines geofy-Logo. Keine Pfeile, keine dicken Konturen, kein Gelb („zu upgespaced“), keine Folgennummer. Vorlage: `jobs/doku-06-himalaya/thumbnail/w.html`.
+
 ### Ablage
 - Neue Folge nach Freigabe: Ordner/Dateien in `wissen-videos/` (js, html, Skript, Timing, Geodaten) und Eintrag in `EXAMPLES` in `js/wissen.js`.
 - Dateinamen der Ergebnisse: `geofy_<serie>_<nr>_<thema>.mp4` und `_cover.png`.

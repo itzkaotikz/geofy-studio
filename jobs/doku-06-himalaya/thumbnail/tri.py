@@ -45,3 +45,4 @@ base=np.array([.98,.60,.24])*(.72+.5*no[...,None]); base=np.where(eyem[...,None]
 c=base*(ao[...,None])*(np.array([.34,.30,.36])+1.25*d[...,None]*np.array([1,.95,.85])+.32*rim[...,None]*np.array([.6,.8,1.]))+  .42*spc[...,None]
 al=cv2.GaussianBlur(mask,(0,0),1.3); out=np.dstack([np.clip(c[...,::-1],0,1)**.85*255,al*255]).astype(np.uint8); cv2.imwrite('tri.png',out)
 bg=np.full((Hh,Ww,3),(200,140,70),np.uint8).astype(np.float32); A=al[...,None]; cv2.imwrite('tt.png',cv2.resize((out[...,:3]*A+bg*(1-A)).astype(np.uint8),None,fx=.5,fy=.5,interpolation=cv2.INTER_AREA))
+np.save('z.npy',z.astype(np.float32)); np.save('mk.npy',al.astype(np.float32))

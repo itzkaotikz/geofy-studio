@@ -1,0 +1,1 @@
+cd /tmp/tn; node sw.js && ffmpeg -nostdin -y -loglevel error -i w1.jpg -i w2.jpg -i w3.jpg -filter_complex "[0]scale=960:-1[a];[1]scale=960:-1[b];[2]split[c1][c2];[c1]scale=960:-1[d];[0]scale=240:-1[e1];[1]scale=240:-1[e2];[c2]scale=240:-1[e3];[e1][e2][e3]hstack=3,pad=960:540:120:180:white[f];[a][b]hstack[p];[d][f]hstack[q];[p][q]vstack" -frames:v 1 t.png
