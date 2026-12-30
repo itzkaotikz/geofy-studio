@@ -5,7 +5,7 @@
  "format": "16:9",
  "platform": "YouTube",
  "look": "v3",
- "status": "wartet-auf-stimme",
+ "status": "fertig",
  "created": "2026-12-25",
  "words": 883,
  "chapters": [
@@ -61,5 +61,6 @@
   "Bilder: Bewohner nur als neutrale Silhouetten, keine Klischees, keine Gewaltdarstellung. VOR UPLOAD auf neue Vorfälle prüfen",
   "1867: Segelschiff Nineveh, 106 Menschen an Land, Angriff am dritten Tag, Rettung durch die Royal Navy",
   "Groß Nikobar: Hafen, Flughafen, Stadt; rund 300 Shompen; Umweltgericht wies Klagen im Februar 2026 ab, Verfahren in Kalkutta läuft (Stand Dezember 2026). VOR UPLOAD PRÜFEN"
- ]
+ ],
+ "voice": "Christian Plasa – Dynamic and Vibrant"
 }

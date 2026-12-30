@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:B;src:url(fonts/BricolageGrotesque.ttf);font-weight:200 800}*{margin:0}body{width:1920px;height:1080px;overflow:hidden}canvas{display:block}</style><canvas id=c width=1920 height=1080></canvas><script>
+const c=document.getElementById('c').getContext('2d'),W=1920,H=1080,V=location.hash.slice(1),OFF='#FBF7EF',PK='#FF3B7F';
+const I=n=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=n});const rnd=(s=>()=>((s=s*16807%2147483647)/2147483647))(2024);
+function lin(x0,y0,x1,y1,st){const g=c.createLinearGradient(x0,y0,x1,y1);st.forEach(([p,k])=>g.addColorStop(p,k));return g}
+function T(t,x,y,s,col=OFF,sh=.45){c.save();c.font=`800 ${s}px B`;c.letterSpacing=-s*.02+'px';c.shadowColor=`rgba(5,20,40,${sh})`;c.shadowBlur=36;c.fillStyle=col;c.fillText(t,x,y);const w=c.measureText(t).width;c.restore();return w}
+function D(t,x,y,s,e='.'){const w=T(t,x,y,s);T(e,x+w+(e=='?'?4:0),y,s,PK)}
+function logo(){const w=T('geofy',100,985,54);T('.',100+w,985,54,PK)}
+const shade=(k='14,34,56',a=.62)=>{c.fillStyle=lin(0,0,1080,0,[[0,`rgba(${k},${a})`],[1,`rgba(${k},0)`]]);c.fillRect(0,0,W,H)};
+(async()=>{await document.fonts.load('800 100px B');
+if(V=='1'){c.filter='saturate(1.25) contrast(1.06)';c.drawImage(await I('a.png'),0,0);c.filter='none';shade('6,28,56',.62);T('Bitte',96,450,166);D('umkehren',96,622,166);logo()}
+if(V=='2'){const b=document.createElement('canvas');b.width=W;b.height=H;const q=b.getContext('2d');let g=q.createLinearGradient(0,0,0,H);g.addColorStop(0,'#4F9CCB');g.addColorStop(.42,'#CFE8EC');g.addColorStop(.43,'#1F7F9E');g.addColorStop(.62,'#4FBFC4');g.addColorStop(.70,'#D9F0E8');g.addColorStop(.72,'#E4D0A4');g.addColorStop(1,'#D9BF8C');q.fillStyle=g;q.fillRect(0,0,W,H);c.filter='blur(14px)';c.drawImage(b,-30,-30,W+60,H+60);c.filter='none';c.drawImage(await I('b.png'),0,0);shade('10,40,62',.62);T('Das war die',96,400,170);D('Antwort',96,580,190);logo()}
+if(V=='3'){c.filter='saturate(1.12)';c.drawImage(await I('c.png'),0,0);c.filter='none';c.fillStyle=lin(0,1080,900,300,[[0,'rgba(4,20,44,.6)'],[1,'rgba(4,20,44,0)']]);c.fillRect(0,0,W,H);T('Gerettet.',96,690,180);D('Dachten sie',96,870,180);logo()}
+document.title='ok'})()</script>
