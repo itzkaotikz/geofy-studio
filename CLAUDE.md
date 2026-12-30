@@ -105,6 +105,8 @@ Details: `pipeline/README.md` (job.json-Felder, Skript- und Tempo-Regeln). Vault
 
 - **YouTube-Thumbnails ruhig halten (Feedback 2026-12-30):** ein helles, realistisches Motiv, 2 bis 5 Wörter in Creme, nur der Punkt in Pink, kleines geofy-Logo. Keine Pfeile, keine dicken Konturen, kein Gelb („zu upgespaced“), keine Folgennummer. **Text trotzdem catchy:** Rätsel, Widerspruch oder Frage („8.849 m zu hoch.“, „Wie kam das hier hoch?“) statt Beschreibung; ergänzt den Titel, wiederholt ihn nicht. Vorlage: `jobs/doku-06-himalaya/thumbnail/w.html`.
 
+- **YouTube-Beschreibung (Wunsch 2026-12-30):** Tags mit in die Beschreibung, aber als rund 15 passende Hashtags am Ende (die 3 wichtigsten zuerst). Keine Komma-Liste in der Beschreibung, das verstößt gegen die YouTube-Regeln; sie kommt ins Tag-Feld.
+
 ### Ablage
 - Neue Folge nach Freigabe: Ordner/Dateien in `wissen-videos/` (js, html, Skript, Timing, Geodaten) und Eintrag in `EXAMPLES` in `js/wissen.js`.
 - Dateinamen der Ergebnisse: `geofy_<serie>_<nr>_<thema>.mp4` und `_cover.png`.
