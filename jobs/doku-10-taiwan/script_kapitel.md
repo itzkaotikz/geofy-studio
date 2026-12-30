@@ -54,7 +54,7 @@ Und auch auf dem Wasser hängt viel. Fast die Hälfte aller großen Containersch
 
 Ein Krieg würde laut einer Berechnung von Bloomberg im ersten Jahr rund zehn Billionen Dollar kosten. Das wäre fast ein Zehntel der Weltwirtschaft, also mehr als bei Corona. Autos, Handys, Medizintechnik: Vieles würde knapp und teuer. Auch in Deutschland.
 
-Deshalb baut TSMC inzwischen auch in Dresden eine Fabrik, zusammen mit Bosch, Infineon und NXP. Ab Ende 2027 sollen dort Chips entstehen, vor allem für Autos. Die allermodernsten bleiben aber in Taiwan.
+Auch deshalb baut TSMC inzwischen auch in Dresden eine Fabrik, zusammen mit Bosch, Infineon und NXP. Ab Ende 2027 sollen dort Chips entstehen, vor allem für Autos. Die allermodernsten bleiben aber in Taiwan.
 
 ## Kapitel 7 – Die große Unbekannte
 
@@ -66,7 +66,7 @@ Und dann ist da noch Japan. Seine westlichste Insel liegt nur rund 110 Kilometer
 
 ## Kapitel 8 – Wie wahrscheinlich ist das?
 
-Heißt das, der Krieg kommt? Nein. Die US-Geheimdienste schrieben im März 2026: China plant derzeit keine Invasion für 2027. Und es hat auch keinen festen Zeitplan. Am liebsten will Peking die Insel ohne Gewalt bekommen.
+Heißt das, der Krieg kommt? Nicht unbedingt. Die US-Geheimdienste schrieben im März 2026: China plant derzeit keine Invasion für 2027. Und es hat auch keinen festen Zeitplan. Am liebsten will Peking die Insel ohne Gewalt bekommen.
 
 Gleichzeitig baut China sein Militär weiter aus und schließt Gewalt nicht aus. Die größte Gefahr könnte deshalb ein Unfall sein: zwei Schiffe, die sich rammen, ein Pilot, der die Nerven verliert.
 
