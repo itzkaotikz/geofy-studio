@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:B;src:url(fonts/BricolageGrotesque.ttf);font-weight:200 800}*{margin:0}body{width:1920px;height:1080px;overflow:hidden}canvas{display:block}</style><canvas id=c width=1920 height=1080></canvas><script>
+const c=document.getElementById('c').getContext('2d'),W=1920,H=1080,V=location.hash.slice(1),OFF='#FBF7EF',PK='#FF3B7F';
+const I=n=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=n});
+function lin(x0,y0,x1,y1,st){const g=c.createLinearGradient(x0,y0,x1,y1);st.forEach(([p,k])=>g.addColorStop(p,k));return g}
+function T(t,x,y,s,col,sh=.35){c.save();c.font=`800 ${s}px B`;c.letterSpacing=-s*.02+'px';c.shadowColor=`rgba(5,20,40,${sh})`;c.shadowBlur=36;c.fillStyle=col;c.fillText(t,x,y);c.restore()}
+function D(t,x,y,s,sh){T(t,x,y,s,OFF,sh);c.save();c.font=`800 ${s}px B`;c.letterSpacing=-s*.02+'px';const w=c.measureText(t).width;c.restore();T('.',x+w,y,s,PK,sh)}
+function logo(){T('geofy',100,985,54,OFF);c.font='800 54px B';c.letterSpacing='-1.1px';T('.',100+c.measureText('geofy').width,985,54,PK)}
+(async()=>{await document.fonts.load('800 100px B');const w=await I('m_w.png'),k=await I('m_k.png'),r=await I('rock.png');
+const fade=i=>{const o=document.createElement('canvas');o.width=W;o.height=H;const q=o.getContext('2d');q.drawImage(i,0,0);q.globalCompositeOperation='destination-in';const g=q.createLinearGradient(140,0,330,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'#000');q.fillStyle=g;q.fillRect(0,0,W,H);return o};
+const r1=await I('r1.png'),r2=await I('r2.png'),r3=await I('r3.png');
+if(V=='1'){c.drawImage(r1,0,0);T('Wie kam',96,390,190,OFF,.7);T('das hier',96,578,190,OFF,.7);T('hoch',96,766,190,OFF,.7);{c.font='800 190px B';c.letterSpacing='-3.8px';T('?',96+c.measureText('hoch').width+6,766,190,PK,.7)};logo()}
+if(V=='2'){c.drawImage(await I('rock.png'),0,0);c.fillStyle=lin(0,0,950,0,[[0,'rgba(24,26,32,.5)'],[1,'rgba(24,26,32,0)']]);c.fillRect(0,0,W,H);T('Das dürfte',96,390,172,OFF,.75);T('hier nicht',96,566,172,OFF,.75);D('liegen',96,742,172,.75);logo()}
+if(V=='3'){c.fillStyle=lin(0,0,0,760,[[0,'#3D6C9C'],[.6,'#86AECB'],[1,'#EAD9C4']]);c.fillRect(0,0,W,H);c.drawImage(fade(w),330,-60,1900,1069);c.fillStyle=lin(0,300,0,760,[[0,'rgba(214,226,234,0)'],[1,'rgba(214,226,234,.6)']]);c.fillRect(0,0,W,H);c.fillStyle=lin(0,0,1050,0,[[0,'rgba(14,38,66,.7)'],[1,'rgba(18,44,74,0)']]);c.fillRect(0,0,W,H);c.drawImage(r3,0,0);T('8.849 m',96,285,196,OFF,.5);D('zu hoch',96,480,196,.5);logo()}
+document.title='ok'})()</script>
