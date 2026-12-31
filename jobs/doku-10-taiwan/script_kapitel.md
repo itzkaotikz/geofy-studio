@@ -1,75 +1,75 @@
-## Kapitel 1 – Die gefährlichste Meerenge
+## Kapitel 1 – Der Morgen danach
 
-Auf dieser Insel entstehen rund 90 Prozent der modernsten Chips der Welt. Sie stecken in Handys, Autos und fast jeder künstlichen Intelligenz. Und genau diese Insel beansprucht eine Atommacht für sich.
+Stell dir vor, du wachst auf, und China hat Taiwan abgeriegelt. Kriegsschiffe rund um die Insel. Kein Frachter kommt mehr rein, keiner mehr raus. Und die Welt hält den Atem an.
 
-Nur rund 130 Kilometer Meer trennen Taiwan an der engsten Stelle von China. China übt dort schon den Ernstfall, mit Kriegsschiffen, Kampfjets und scharfer Munition.
+Das ist nicht passiert. Aber China übt es schon, mit Kampfjets und scharfer Munition. Und Fachleute spielen immer wieder durch, was danach kommt.
 
-Aber was würde passieren, wenn aus der Übung Ernst wird? Fachleute haben das durchgespielt, immer und immer wieder. Und das Ergebnis würde auch dich treffen, selbst wenn du 9.000 Kilometer entfernt wohnst.
+Ihr Ergebnis würde auch dich treffen, selbst am anderen Ende der Welt. Denn auf dieser Insel entsteht etwas, das in fast jedem Handy steckt. Und am Ende hängt alles an einer Frage, die niemand beantworten will.
 
-## Kapitel 2 – Warum es zwei Chinas gab
+## Kapitel 2 – Wenn die Schiffe kommen
 
-Um das zu verstehen, müssen wir ins Jahr 1949. In China endet ein Bürgerkrieg. Die Kommunisten unter Mao siegen und gründen die Volksrepublik. Die Verlierer fliehen übers Meer, auf die Insel Taiwan.
+Bleiben wir bei diesem Morgen. In den Häfen von Taiwan stehen die Kräne still. Tanker drehen auf dem Meer um. In den Supermärkten werden die ersten Regale leer.
 
-Dort regieren sie erst als Diktatur weiter. Heute ist Taiwan eine Demokratie mit über 23 Millionen Menschen, eigener Regierung, eigener Armee und eigener Währung.
+Noch ist kein Schuss gefallen. Genau das macht eine Blockade so gefährlich: China müsste gar nicht landen. Es müsste nur warten.
 
-Peking sagt trotzdem: Taiwan ist ein Teil von uns. Die Regierung in Taipeh sagt: Über unsere Zukunft entscheiden nur wir. Und die meisten Taiwaner wollen laut Umfragen vor allem eins: dass alles so bleibt, wie es ist.
+Denn Taiwan hat einen wunden Punkt: Strom. Fast die Hälfte davon kommt aus Gas, und dieses Gas kommt mit dem Schiff. Der Vorrat reicht nur für etwa elf Tage.
 
-Offiziell anerkannt wird Taiwan nur von rund einem Dutzend Staaten. Auch Deutschland gehört nicht dazu. Trotzdem machen fast alle mit der Insel Geschäfte.
+Danach müsste die Insel sparen. Erst in den Fabriken, dann in den Wohnungen. Und irgendwann müsste jemand entscheiden: Geben wir nach? Oder versucht jemand, die Blockade zu durchbrechen?
 
-## Kapitel 3 – Die Insel vor Chinas Haustür
+Eine amerikanische Denkfabrik hat genau das 26-mal durchgespielt. Ihr Fazit: Eine Blockade ist kein bequemer Mittelweg. Sobald Schiffe aufeinandertreffen, kann daraus ein großer Krieg werden.
 
-Wie nah sich beide Seiten sind, zeigt eine kleine Insel: Kinmen. Sie wird von Taiwan regiert, liegt aber nur rund zwei Kilometer vor der chinesischen Küste.
+Erste Schritte sieht man schon heute. Ende 2025 übte China, Taiwans Häfen abzuriegeln. Und an Weihnachten 2026 fuhren chinesische Behördenschiffe östlich der Insel Patrouille.
 
-1958 schlagen hier in wenigen Wochen fast eine halbe Million Granaten ein. Danach einigen sich beide Seiten auf etwas völlig Absurdes: Sie beschießen sich nur noch jeden zweiten Tag. Oft mit Flugblättern statt Sprengstoff. Und das bis 1979.
+## Kapitel 3 – Wenn die Soldaten kommen
 
-Heute fahren zwischen beiden Küsten Fähren. Aber am Strand stehen noch immer rostige Stahlspitzen, die einmal Landungsboote aufhalten sollten.
+Das zweite Szenario ist der direkte Angriff. Auf der Karte sieht das einfach aus: ein riesiges Land, eine kleine Insel, dazwischen nur eine schmale Meerenge.
 
-## Kapitel 4 – Die natürliche Festung
+Doch dieses Meer ist berüchtigt für Stürme, Nebel und hohe Wellen. Hunderttausende Soldaten müssten hinüber. Und das ginge nur in wenigen Monaten im Jahr.
 
-Und damit sind wir beim ersten Szenario: einer Invasion. Auf der Karte sieht das einfach aus. In Wirklichkeit wäre es eine der schwierigsten Militäraktionen der Geschichte.
+Dann kommt die Küste. Nur etwa 14 Strände eignen sich laut Fachleuten für eine Landung. Taiwan kennt sie alle. Dahinter warten Städte, Reisfelder und steile Berge.
 
-Hunderttausende Soldaten müssten über ein Meer, das für Stürme, Nebel und hohe Wellen bekannt ist. Eine Überfahrt in dieser Größe ginge nur in wenigen Monaten im Jahr.
+Auch das wurde durchgespielt. In den meisten Runden scheitert der Angriff, wenn die USA und Japan helfen. Aber gewonnen hat am Ende trotzdem niemand: Zehntausende Opfer, Dutzende versenkte Schiffe, eine zerstörte Wirtschaft.
 
-Dann kommt die Küste. Fachleute zählen nur etwa 14 Strände, die sich für eine Landung eignen. Dahinter liegen Städte, Reisfelder und Berge, fast 4.000 Meter hoch.
+## Kapitel 4 – Die Insel, die jeden zweiten Tag beschossen wurde
 
-Eine amerikanische Denkfabrik hat so einen Angriff 24-mal durchgespielt. In den meisten Runden scheitert die Invasion, wenn die USA und Japan helfen. Aber der Preis ist auf allen Seiten riesig: Zehntausende Opfer und Dutzende versenkte Schiffe.
+Wie nah sich beide Seiten sind, siehst du auf Kinmen. Diese kleine Insel wird von Taiwan regiert. Aber die chinesische Küste liegt direkt gegenüber, nur rund zwei Kilometer entfernt.
 
-## Kapitel 5 – Angriff ohne Landung
+1958 schlagen hier fast eine halbe Million Granaten ein. Danach passiert etwas völlig Absurdes: Beide Seiten beschießen sich nur noch jeden zweiten Tag. Oft mit Flugblättern statt Sprengstoff. Und das über zwanzig Jahre lang.
 
-Doch China müsste gar nicht landen. Das zweite Szenario heißt Blockade. Schiffe und Flugzeuge riegeln die Insel einfach ab.
+Heute fahren hier Fähren hin und her. Aber am Strand stehen noch immer rostige Stahlspitzen, die einmal Landungsboote aufhalten sollten.
 
-Und hier hat Taiwan einen wunden Punkt: Energie. Rund 95 Prozent davon kommen über das Meer. Fast die Hälfte des Stroms wird aus Gas gemacht. Und die Gasreserve reicht nur für etwa elf Tage.
+## Kapitel 5 – Woher der Streit kommt
 
-Die ersten Schritte dahin kann man schon sehen. Ende 2025 übte China, Taiwans Häfen abzuriegeln. Und an Weihnachten 2026 schickte es Behördenschiffe östlich der Insel auf Patrouille. Kein Krieg, aber auch kein normaler Alltag.
+Aber warum will China diese Insel überhaupt? Dafür müssen wir kurz zurück ins Jahr 1949. In China endet ein Bürgerkrieg. Die Kommunisten gewinnen. Die Verlierer fliehen übers Meer, nach Taiwan.
 
-Auch die Blockade haben die Fachleute durchgespielt, diesmal 26-mal. Ihr Fazit: Sie wäre kein bequemer Mittelweg. Sobald jemand versucht, sie zu durchbrechen, kann daraus ein großer Krieg werden.
+Erst regieren sie dort als Diktatur. Heute ist Taiwan eine Demokratie, mit eigener Regierung, eigener Armee und eigenem Geld. Offiziell anerkannt wird es trotzdem nur von zwölf Staaten. Deutschland gehört nicht dazu.
+
+Peking sagt: Taiwan ist ein Teil von uns. Die Regierung in Taipeh sagt: Über unsere Zukunft entscheiden nur wir. Und die meisten Menschen dort wollen laut Umfragen vor allem eins: dass alles so bleibt, wie es ist.
 
 ## Kapitel 6 – Der Schild aus Silizium
 
-Warum ist diese Insel der Welt so wichtig? Wegen einer Firma, die kaum jemand kennt: TSMC. Sie baut die Chips für Apple, Nvidia und viele andere.
+Und dann ist da noch der Grund, warum die ganze Welt zuschaut. In Taiwan sitzt eine Firma, die kaum jemand kennt: TSMC. Sie baut die Chips für Apple, Nvidia und viele andere.
 
-Manche nennen das Taiwans Schild aus Silizium. Die Idee dahinter: Alle brauchen diese Fabriken, auch China. Wer sie zerstört, schadet sich selbst.
+Rund 90 Prozent der modernsten Chips der Welt kommen von dieser Insel. Manche nennen das ihren Schild aus Silizium. Die Idee: Wer diese Fabriken zerstört, schadet sich selbst. Auch China.
 
-Und auch auf dem Wasser hängt viel. Fast die Hälfte aller großen Containerschiffe der Welt fuhr 2022 durch die Taiwanstraße. Darin steckt alles, von Möbeln bis zu deinen Turnschuhen.
+Ein Krieg würde laut Bloomberg schon im ersten Jahr fast ein Zehntel der Weltwirtschaft kosten. Autos, Handys, Medizintechnik: Vieles würde knapp und teuer. Auch in Deutschland.
 
-Ein Krieg würde laut einer Berechnung von Bloomberg im ersten Jahr rund zehn Billionen Dollar kosten. Das wäre fast ein Zehntel der Weltwirtschaft, also mehr als bei Corona. Autos, Handys, Medizintechnik: Vieles würde knapp und teuer. Auch in Deutschland.
+Deshalb entsteht in Dresden gerade eine Chipfabrik, an der TSMC beteiligt ist. Aber die allermodernsten Chips bleiben in Taiwan.
 
-Auch deshalb baut TSMC inzwischen auch in Dresden eine Fabrik, zusammen mit Bosch, Infineon und NXP. Ab Ende 2027 sollen dort Chips entstehen, vor allem für Autos. Die allermodernsten bleiben aber in Taiwan.
+## Kapitel 7 – Die Frage, die niemand beantwortet
 
-## Kapitel 7 – Die große Unbekannte
+Und damit sind wir bei der Frage vom Anfang: Würden die USA eingreifen? Darauf geben sie seit Jahrzehnten absichtlich keine klare Antwort. China soll nicht zu mutig werden. Und Taiwan auch nicht.
 
-Die wichtigste Frage bleibt: Würden die USA eingreifen? Darauf geben sie seit Jahrzehnten absichtlich keine klare Antwort. China soll nicht zu mutig werden. Und Taiwan auch nicht.
+Im Dezember 2026 wird es noch unklarer. Präsident Trump nennt Taiwan einen Teil von China. Sein Außenministerium sagt, an der offiziellen Linie habe sich nichts geändert. Taiwans Präsident widerspricht: Taiwan ist Taiwan.
 
-Doch im Dezember 2026 sorgt Präsident Trump für Aufregung: Er nennt Taiwan einen Teil von China. Sein Außenministerium sagt, an der offiziellen Linie habe sich nichts geändert. Taiwans Präsident widerspricht: Taiwan ist Taiwan.
+Auch Japan schaut genau hin. Seine westlichste Insel liegt nur rund 110 Kilometer von Taiwan entfernt. Die Regierungschefin sagte 2025: Ein Angriff könnte auch Japans Überleben bedrohen. China reagierte empört.
 
-Und dann ist da noch Japan. Seine westlichste Insel liegt nur rund 110 Kilometer von Taiwan entfernt. Japans Regierungschefin sagte 2025: Ein Angriff auf Taiwan könnte auch Japans Überleben bedrohen. China reagierte empört.
+## Kapitel 8 – Kommt der Krieg?
 
-## Kapitel 8 – Wie wahrscheinlich ist das?
+Heißt das, der Krieg kommt? Nicht unbedingt. Die US-Geheimdienste schrieben im März 2026: China plant derzeit keine Invasion für 2027. Einen festen Zeitplan gibt es auch nicht.
 
-Heißt das, der Krieg kommt? Nicht unbedingt. Die US-Geheimdienste schrieben im März 2026: China plant derzeit keine Invasion für 2027. Und es hat auch keinen festen Zeitplan. Am liebsten will Peking die Insel ohne Gewalt bekommen.
+Aber China baut sein Militär weiter aus und schließt Gewalt nicht aus. Die größte Gefahr könnte deshalb ein Unfall sein: zwei Schiffe, die sich rammen, ein Pilot, der die Nerven verliert.
 
-Gleichzeitig baut China sein Militär weiter aus und schließt Gewalt nicht aus. Die größte Gefahr könnte deshalb ein Unfall sein: zwei Schiffe, die sich rammen, ein Pilot, der die Nerven verliert.
+Vielleicht hält der Frieden aus einem einfachen Grund: Am Ende würden alle verlieren. Was denkst du, schützen die Chips Taiwan, oder machen sie die Insel erst recht zum Ziel?
 
-Vielleicht ist genau das der Grund, warum es seit über 75 Jahren nicht zum großen Krieg gekommen ist: Am Ende würden alle verlieren.
-
-Was denkst du: Schützen die Chips Taiwan? Oder machen sie die Insel erst recht zum Ziel? Schreib es in die Kommentare. Und wenn dir die Doku gefallen hat, abonnier Geofy.
+Und wenn du sehen willst, was passiert, wenn aus einer Linie auf der Karte eine tödliche Grenze wird: Hier geht es weiter mit Korea.

@@ -7,38 +7,38 @@
  "look": "v3",
  "status": "wartet-auf-stimme",
  "created": "2026-12-30",
- "words": 879,
+ "words": 846,
  "chapters": [
   {
-   "title": "Kapitel 1 – Die gefährlichste Meerenge",
+   "title": "Kapitel 1 – Der Morgen danach",
    "start": 0
   },
   {
-   "title": "Kapitel 2 – Warum es zwei Chinas gab",
+   "title": "Kapitel 2 – Wenn die Schiffe kommen",
    "start": 3
   },
   {
-   "title": "Kapitel 3 – Die Insel vor Chinas Haustür",
-   "start": 7
+   "title": "Kapitel 3 – Wenn die Soldaten kommen",
+   "start": 9
   },
   {
-   "title": "Kapitel 4 – Die natürliche Festung",
-   "start": 10
+   "title": "Kapitel 4 – Die Insel, die jeden zweiten Tag beschossen wurde",
+   "start": 13
   },
   {
-   "title": "Kapitel 5 – Angriff ohne Landung",
-   "start": 14
+   "title": "Kapitel 5 – Woher der Streit kommt",
+   "start": 16
   },
   {
    "title": "Kapitel 6 – Der Schild aus Silizium",
-   "start": 18
+   "start": 19
   },
   {
-   "title": "Kapitel 7 – Die große Unbekannte",
+   "title": "Kapitel 7 – Die Frage, die niemand beantwortet",
    "start": 23
   },
   {
-   "title": "Kapitel 8 – Wie wahrscheinlich ist das?",
+   "title": "Kapitel 8 – Kommt der Krieg?",
    "start": 26
   }
  ],
@@ -63,6 +63,10 @@
   "Politisch neutral: beide Positionen genannt, keine Prognose",
   "CSIS-Planspiel Blockade, Juli 2025: 26 Runden, Eskalationsgefahr",
   "Dresden (ESMC): Start Herbst bis Ende 2027 geplant",
-  "Yonaguni rund 110 km von Taiwan; Takaichi am 7.11.2025, China protestierte"
- ]
+  "Yonaguni rund 110 km von Taiwan; Takaichi am 7.11.2025, China protestierte",
+  "Szene „Morgen danach“ ist ausdrücklich ein gedachtes Szenario",
+  "Schluss verweist auf Korea: Doku 7 muss vorher online sein, Endbildschirm darauf setzen",
+  "Dresden: ESMC, Beteiligte TSMC, Bosch, Infineon, NXP"
+ ],
+ "fassung": "2 (31.12.2026, nach Statistik-Analyse umgestellt)"
 }
