@@ -1,0 +1,63 @@
+{
+ "title": "Ein Schnitt, und das Internet ist weg",
+ "series": "Geofy Doku",
+ "nr": 12,
+ "format": "16:9",
+ "platform": "YouTube",
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2027-01-02",
+ "words": 874,
+ "chapters": [
+  {
+   "title": "Kapitel 1 – Ein Land verschwindet",
+   "start": 0
+  },
+  {
+   "title": "Kapitel 2 – Die Cloud liegt im Wasser",
+   "start": 4
+  },
+  {
+   "title": "Kapitel 3 – Die Frau mit dem Spaten",
+   "start": 7
+  },
+  {
+   "title": "Kapitel 4 – Der Anker",
+   "start": 11
+  },
+  {
+   "title": "Kapitel 5 – Die Lauscher",
+   "start": 15
+  },
+  {
+   "title": "Kapitel 6 – Wo es keinen Umweg gibt",
+   "start": 18
+  },
+  {
+   "title": "Kapitel 7 – Angeln nach dem Internet",
+   "start": 21
+  },
+  {
+   "title": "Kapitel 8 – Fäden aus Glas",
+   "start": 24
+  }
+ ],
+ "youtube_title": "Ein Schnitt, und das Internet ist weg: Wie sicher sind unsere Seekabel?",
+ "check": [
+  "Tonga 15.1.2022: einziges internationales Kabel, gut fünf Wochen offline, rund 90 km ersetzt (NPR, Australian Institute of International Affairs)",
+  "Kabel so dick wie ein Gartenschlauch, Fasern haardünn (ASME, Earthdate)",
+  "Mehr als 99 % der internationalen Daten laufen über Seekabel (ITU); andere Quellen 97 bis 98 % (Internet Society)",
+  "Armenien 28.3.2011: 75-Jährige, je nach Quelle 5 bis 12 Stunden; laut Anbietern war nur rund die Hälfte der Kunden betroffen (IEEE Spectrum, The World)",
+  "150 bis 200 Kabelschäden pro Jahr (ICPC)",
+  "C-Lion1 Rostock–Helsinki, November 2024: Internet lief weiter (heise, Cloudflare)",
+  "Fitburg 31.12.2025: Anker rund 70 Seemeilen geschleift, 2 Kabel; Urteil 5.11.2026: Kapitän 3 Jahre 6 Monate, Bootsmann 2 Jahre 10 Monate; beide bestreiten, nicht rechtskräftig (Iceland News, SubTel Forum): VOR UPLOAD STAND DER BERUFUNG PRÜFEN",
+  "Russland weist Beteiligung zurück (Reuters zum Fall Eagle S)",
+  "Ivy Bells 1971: USS Halibut, rund 120 m Tiefe, Gerät rund 6 m lang, Verrat durch Ronald Pelton 1980 (Wikipedia, Military.com)",
+  "Rubymar Februar 2024: drei Kabel, vermutlich Anker (Maritime Executive)",
+  "Matsu Februar 2023: beide Kabel in sechs Tagen, 50 Tage eingeschränkt (The Diplomat, PBS)",
+  "Rund 60 Kabelschiffe weltweit (verlegen und warten), weniger als 20 nur für Reparaturen (Scientific American)",
+  "Mehr als 500 Kabel, über 1 Mio. km (ITU: rund 500 Kabel, 1,7 Mio. km; TeleGeography: über 600 inklusive geplant)",
+  "NATO-Mission Baltic Sentry seit Januar 2025, läuft laut The Defense Post im Dezember 2026 weiter",
+  "Schluss verweist auf Doku 10 Taiwan: muss vorher online sein (geplant Mi 13.1.)"
+ ]
+}
