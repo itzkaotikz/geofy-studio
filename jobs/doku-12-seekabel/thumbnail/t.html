@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf8><style>@font-face{font-family:B;src:url(fonts/BricolageGrotesque.ttf);font-weight:200 800}*{margin:0}body{width:1920px;height:1080px;overflow:hidden}canvas{display:block}</style><canvas id=c width=1920 height=1080></canvas><script>
+let c=document.getElementById('c').getContext('2d'),W=1920,H=1080,V=location.hash.slice(1),OFF='#FBF7EF',PK='#FF3B7F';
+const I=n=>new Promise(r=>{const i=new Image;i.onload=()=>r(i);i.src=n});const rnd=(s=>()=>((s=s*16807%2147483647)/2147483647))(2024);
+function lin(x0,y0,x1,y1,st){const g=c.createLinearGradient(x0,y0,x1,y1);st.forEach(([p,k])=>g.addColorStop(p,k));return g}
+function T(t,x,y,s,col=OFF,sh=.45){c.save();c.font=`800 ${s}px B`;c.letterSpacing=-s*.02+'px';c.shadowColor=`rgba(5,20,40,${sh})`;c.shadowBlur=36;c.fillStyle=col;c.fillText(t,x,y);const w=c.measureText(t).width;c.restore();return w}
+function D(t,x,y,s,e='.'){const w=T(t,x,y,s);T(e,x+w+(e=='?'?4:0),y,s,PK)}
+function logo(){const w=T('geofy',100,985,54);T('.',100+w,985,54,PK)}
+const shade=(k='14,34,56',a=.62)=>{c.fillStyle=lin(0,0,1080,0,[[0,`rgba(${k},${a})`],[1,`rgba(${k},0)`]]);c.fillRect(0,0,W,H)};
+
+// Schiff als Silhouette, Hoehe der Wasserlinie y
+function ship(x,y,s,col,dir=1){c.save();c.translate(x,y);c.scale(s*dir,s);c.fillStyle=col;c.beginPath();c.moveTo(-262,-34);c.lineTo(-262,-42);c.lineTo(-120,-40);c.lineTo(120,-44);c.lineTo(282,-62);c.lineTo(238,2);c.lineTo(-250,2);c.closePath();c.fill();
+ c.beginPath();c.moveTo(-205,-40);c.lineTo(-200,-72);c.lineTo(-118,-74);c.lineTo(-112,-40);c.fill();c.beginPath();c.moveTo(-84,-40);c.lineTo(-76,-88);c.lineTo(-22,-88);c.lineTo(-14,-40);c.fill();c.fillRect(-62,-108,30,24);
+ c.beginPath();c.moveTo(6,-40);c.lineTo(14,-104);c.lineTo(74,-106);c.lineTo(98,-72);c.lineTo(104,-42);c.fill();c.beginPath();c.moveTo(24,-104);c.lineTo(38,-196);c.lineTo(46,-196);c.lineTo(58,-104);c.fill();c.fillRect(20,-168,44,5);c.fillRect(26,-146,32,5);c.fillRect(40,-226,3,34);c.beginPath();c.arc(-46,-116,13,0,7);c.fill();
+ c.fillRect(-52,-150,4,40);c.fillRect(140,-66,34,20);c.lineWidth=5;c.strokeStyle=col;c.beginPath();c.moveTo(170,-60);c.lineTo(222,-72);c.stroke();c.lineWidth=1.6;c.beginPath();c.moveTo(42,-224);c.lineTo(270,-60);c.moveTo(42,-190);c.lineTo(-256,-42);c.stroke();c.restore()}
+function mir(x,y,s,col,dir,a){const o=document.createElement('canvas');o.width=W;o.height=H;const k=c;c=o.getContext('2d');c.save();c.translate(0,2*y);c.scale(1,-1);ship(x,y,s,col,dir);c.restore();const q=c;c=k;c.save();c.globalAlpha=a;c.filter='blur(2.5px)';const h=Math.ceil(200*s);for(let r=0;r<h;r+=3){const d=Math.sin(r*.35)*r*.05+Math.sin(r*.11+x)*r*.035;c.globalAlpha=a*(1-r/h);c.drawImage(o,0,y+r,W,3,d,y+r,W,3)}c.restore()}
+(async()=>{await document.fonts.load('800 100px B');
+if(V=='1'){c.drawImage(await I('u0.png'),0,0);shade('4,34,54',.50);T('Hier war mal',96,250,160);D('Internet',96,424,160);logo()}
+if(V=='2'){c.drawImage(await I('u1.png'),0,0);shade('4,34,54',.50);T('Nur ein',96,330,176);D('Unfall',96,520,176,'?');logo()}
+if(V=='3'){c.drawImage(await I('u2.png'),0,0);shade('28,38,50',.62);T('Dein ganzes',96,200,150);D('Internet',96,362,150);logo()}
+document.title='ok'})()</script>
