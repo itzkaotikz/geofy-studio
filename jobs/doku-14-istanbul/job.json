@@ -1,0 +1,65 @@
+{
+ "title": "16 Millionen Menschen warten auf das große Beben",
+ "series": "Geofy Doku",
+ "nr": 14,
+ "format": "16:9",
+ "platform": "YouTube",
+ "look": "v3",
+ "status": "wartet-auf-stimme",
+ "created": "2027-01-02",
+ "words": 833,
+ "chapters": [
+  {
+   "title": "Der Feiertag",
+   "start": 0
+  },
+  {
+   "title": "Der Riss unter den Inseln",
+   "start": 4
+  },
+  {
+   "title": "Der Reißverschluss",
+   "start": 8
+  },
+  {
+   "title": "Der kleine Weltuntergang",
+   "start": 12
+  },
+  {
+   "title": "Es wandert",
+   "start": 14
+  },
+  {
+   "title": "Nicht das Beben, die Häuser",
+   "start": 18
+  },
+  {
+   "title": "Der Wettlauf",
+   "start": 23
+  },
+  {
+   "title": "Bleiben oder gehen?",
+   "start": 26
+  }
+ ],
+ "youtube_title": "Wann kommt das große Beben in Istanbul?",
+ "check": [
+  "23.4.2025, 12:49 Uhr, Magnitude 6,2, Feiertag, mind. 236 Verletzte, eine verlassene Ruine eingestürzt (AP/OPB, AOL, RNZ) – belegt",
+  "Plattenbewegung rund 23 mm pro Jahr; Beben wandern seit rund 15 Jahren nach Osten Richtung Prinzeninseln (GFZ, Science 2026) – belegt, Deutung bleibt Annahme",
+  "Etwa 50 Prozent Wahrscheinlichkeit für M 7,2 bis 7,4 in den kommenden Jahrzehnten (GFZ 2026) – vor Upload Wortlaut nochmal prüfen; ältere Schätzung: 41 Prozent bis 2034",
+  "Rund 30-mal so viel Energie: gerechnet M 7,2 gegen M 6,2 (Faktor 31,6)",
+  "1999 Izmit: 3:02 Uhr, 37 Sekunden, über 17.000 Tote (amtlich) – belegt",
+  "Letztes ganz großes Beben auf diesem Abschnitt 1766; Beben 1894 wird unterschiedlich eingeordnet – Formulierung 'kein ganz großes' ist bewusst vorsichtig",
+  "1509: 4.000 bis 5.000 Tote (Schätzung), Name 'Kleiner Jüngster Tag'; Kuppel der Hagia Sophia 558 eingestürzt – belegt",
+  "Überprüfte Gebäude: von rund 40.000 etwa die Hälfte mit hohem Risiko (Stadt Istanbul, Stand Juli 2026). Auswahl alter Häuser, nicht repräsentativ",
+  "Gepackter Notfallrucksack 'in manchen Wohnungen' und Japan-Vergleich: Allgemeinwissen",
+  "Vor Upload prüfen, ob es neue Beben gab; Ton sachlich halten"
+ ],
+ "sources": [
+  "https://www.opb.org/article/2025/04/23/a-magnitude-6-2-quake-shakes-istanbul-and-injures-more-than-230-people",
+  "https://www.aol.com/news/more-200-injured-jumping-buildings-081422771.html",
+  "https://www.hurriyetdailynews.com/seafloor-sensors-to-cut-quake-warning-time-in-marmara-215963",
+  "https://www.dailysabah.com/turkiye/istanbul-quake-raises-importance-of-early-smartphone-warnings/news",
+  "https://www.gfdrr.org/en/feature-story/strengthening-istanbuls-future"
+ ]
+}

@@ -1,0 +1,1 @@
+cd /tmp/sz; W=$1; H=$((W*9/16)); shift; for i in "$@"; do timeout 550 ./w $i $W | ffmpeg -nostdin -y -loglevel error -f rawvideo -pix_fmt rgb24 -s ${W}x$H -i - u$i.png; done; ffmpeg -nostdin -y -loglevel error -i u0.png -i u1.png -i u2.png -filter_complex "[0]scale=640:-1[x];[1]scale=640:-1[y];[2]scale=640:-1,pad=1280:360[b];[x][y]hstack[a];[a][b]vstack" o.jpg
